@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>2027 跨年 · 五城分日路线</name>
+    <name>2027 跨年 · 六地分日路线</name>
     <Folder>
       <name>亚庇</name>
       <Folder>
@@ -682,6 +682,112 @@
           <description>08:10 乘出租车去澳门机场 08:50 前到机场。80 元为出租车预算，回程无机场站上客附加费。备简餐，11:50 直飞，14:20 抵浦东 T2。</description>
           <Point>
             <coordinates>113.572,22.154,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+    </Folder>
+    <Folder>
+      <name>潮汕</name>
+      <Folder>
+        <name>12.30 周三 · 落地直奔南澳，留半个下午看海</name>
+        <Placemark>
+          <name>1 · 潮汕机场</name>
+          <description>10:45 虹桥出发，12:55 抵达潮汕 08:45 到虹桥 T1，搭春秋 9C8915。带份简餐，抵达后取箱，约 13:40 与司机会合。</description>
+          <Point>
+            <coordinates>116.50555,23.55014,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>2 · 厚湾度假酒店</name>
+          <description>13:40 专车过南澳大桥 全程约 82 公里，给路上留 1.5 至 2 小时。直接去后宅镇北侧的厚湾，15:00 后可入住。 / 15:30 放好行李，去公共区看海 两晚都住这里。房间阳台看山，公共区看海。先约好明天的旅拍和手作，再端杯茶坐到天色变暗。 / 20:00 回酒店休息 约好回程车，车费已计入晚餐一项。今晚早点睡，明天不设闹钟。</description>
+          <Point>
+            <coordinates>117.025252,23.444473,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>3 · 前江湾海滨路</name>
+          <description>18:00 后宅镇的第一顿海鲜 打车约 10–15 分钟到海滨路。可找聚兴餐厅，点清蒸鱼、炒青菜和紫菜炒饭。海鲜先问斤价、重量和加工费。</description>
+          <Point>
+            <coordinates>117.023583,23.418119,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+      <Folder>
+        <name>12.31 周四 · 睡到自然醒，在海边过跨年夜</name>
+        <Placemark>
+          <name>1 · 厚湾度假酒店</name>
+          <description>09:30 慢慢吃一顿双人早餐 早餐时段参考 08:30–10:30。吃完回阳台坐坐，不用赶环岛车。 / 10:45 海边旅拍或做一只香囊 套餐每房含一次旅拍，送 3 张简修照片。手工可选传统香囊或黏土相框。按酒店预约时间二选一或分开做。 / 12:30 简单午餐，回房午睡 提前确认酒店午餐，吃一碗海鲜粿条或简餐。若店内不供餐，可请前台推荐外送。午后整块时间留白。 / 20:00 带上甜汤回酒店倒数 提前约车回去。买两碗甜汤和喜欢的饮料，回房听音乐，聊聊新一年的计划。</description>
+          <Point>
+            <coordinates>117.025252,23.444473,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>2 · 前江湾海滨路</name>
+          <description>16:00 前江湾沙滩散步 从酒店叫车约 4 公里到海滨路。沿着沙滩公园慢慢走，找家店坐下喝杯单丛，等海面颜色变化。 / 17:45 早点吃跨年晚餐 就近订后宅镇海鲜排档。两个人点白灼虾、清蒸贝类、鱼丸紫菜汤和一份主食，避开晚饭高峰。</description>
+          <Point>
+            <coordinates>117.023583,23.418119,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+      <Folder>
+        <name>01.01 周五 · 上午离岛，下午在韩江边喝茶</name>
+        <Placemark>
+          <name>1 · 厚湾度假酒店</name>
+          <description>09:15 从容吃早餐，收好行李 上午继续在酒店休息。约 10:45 退房，提前约好跨城专车来酒店接。</description>
+          <Point>
+            <coordinates>117.025252,23.444473,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>2 · 腾瑞皇冠假日</name>
+          <description>11:00 离岛直达潮州 专车从厚湾去韩江东岸的腾瑞皇冠假日。出岛一般不再单收桥费，提前谈好总价。 / 14:00 到酒店后吃点东西 先寄存行李，在附近吃碗粿条。若 13:30 前已到，可在四楼潮江楼单点，午餐 14:00 结束。晚到就把午饭和下午茶合并。 / 15:30 在窗前找广济桥 入住后从房间看江，或在大堂吧点一壶茶。房型带浴缸，室外泳池冬季关闭。 / 19:00 在酒店附近吃潮州菜 两人可点卤鹅拼盘、普宁豆腐和一份砂锅粥。想留在房里看夜景，也可换成酒店送餐。</description>
+          <Point>
+            <coordinates>116.655007,23.655307,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>3 · 广济桥</name>
+          <description>17:30 从东岸看古桥和江面 沿韩江东岸走一小段，远看桥亭和对岸城楼。今晚不买票登桥，适合拍照后慢慢走回酒店。</description>
+          <Point>
+            <coordinates>116.650654,23.66525,0</coordinates>
+          </Point>
+        </Placemark>
+      </Folder>
+      <Folder>
+        <name>01.02 周六 · 过广济桥，吃完牛肉火锅回上海</name>
+        <Placemark>
+          <name>1 · 腾瑞皇冠假日</name>
+          <description>09:00 退房寄存，吃一碗粿条 酒店不含早餐。行李寄前台，在附近吃早餐，再短途打车去广济桥东端。 / 13:35 回酒店取箱，留出缓冲 从古城外围上车，回韩江东岸拿行李。节假日按实际管制选上车点，提前约好送机车。</description>
+          <Point>
+            <coordinates>116.655007,23.655307,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>2 · 广济桥</name>
+          <description>10:00 从东向西走广济桥 冬季周末正常 09:00 开放。看石墩、桥亭和中段相连的浮船，走到古城一侧。按两张全价票预留，遇节日优惠以现场为准。</description>
+          <Point>
+            <coordinates>116.650654,23.66525,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>3 · 牌坊街</name>
+          <description>10:50 广济门进城，沿牌坊街逛小吃 穿过广济门，沿东门街走到牌坊街。两人分一份春饼、一碗鸭母捻，给午饭留点胃口。 / 12:10 潮汕牛肉火锅 可去太平路 514 号附近的官塘牌坊楼。两人点吊龙、嫩肉、牛肉丸和青菜，蘸沙茶。等位超过 20 分钟就换附近店。</description>
+          <Point>
+            <coordinates>116.64526,23.66445,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>4 · 开元寺</name>
+          <description>11:35 开元寺看屋脊和庭院 从牌坊街拐进开元路，安静逛约 20 分钟。遇临时管制或人多就直接去午饭。</description>
+          <Point>
+            <coordinates>116.644689,23.665992,0</coordinates>
+          </Point>
+        </Placemark>
+        <Placemark>
+          <name>潮汕机场</name>
+          <description>15:00 前往揭阳潮汕机场 争取 16:30 前到，办理托运。18:50 搭东航 MU9012 直飞，21:00 落地浦东 T1。</description>
+          <Point>
+            <coordinates>116.50555,23.55014,0</coordinates>
           </Point>
         </Placemark>
       </Folder>
