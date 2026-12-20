@@ -59,69 +59,287 @@ body{font-size:14px}.topbar,.tag,.kicker{font-size:11px}.topbar{margin-bottom:14
 .sheet.compact .pin{padding:6px 0}.sheet.compact .pin p{font-size:12.5px}.sheet.compact .box{padding:10px 12px}.sheet.compact .hero{padding:13px 17px}.sheet.compact .notice,.sheet.compact .alert{padding:7px 10px}.sheet.compact .daysum{padding:4px 0}
 }
 @media screen{.tabs button .airline{display:block;margin:4px 0 0;font-size:.83rem;line-height:1.3;white-space:nowrap}.tabs button .airline b.airtotal{display:inline;font-size:inherit;font-weight:600}@media(max-width:370px){.tabs button .airline{font-size:.72rem}}}@media print{.sheet:first-child{padding-top:9mm}.sheet:first-child .refs{gap:2px 10px;line-height:1.3;margin:4px 0 6px}.sheet:first-child .topbar{margin-bottom:8px;padding-bottom:6px}.sheet:first-child .box{padding:10px 13px}.sheet:first-child .divider{margin-top:4px;padding-top:6px}.sheet:first-child .money{margin:8px 0}.sheet:first-child .hero{padding:13px 17px}.sheet:first-child .alert,.sheet:first-child .notice{padding:7px 9px;margin:6px 0}.sheet:first-child .leg{padding:6px 0}.sheet:first-child .room{padding-top:5px}}
-@media screen{
-html{scroll-padding-top:15px}
-body{background:#f3f7f6;color:#11373b;font-size:1rem;--ink:#0c4144;--teal:#006857;--line:#d6e3df;--rust:#aa4023}
-main{max-width:1250px;padding:0 30px 48px}
-.topbar{padding:16px 0 14px;margin:0 0 20px}
-.mast{display:flex;align-items:center;gap:9px;font-size:.94rem;letter-spacing:1.4px;color:#155654}
-.mast svg{width:33px;height:33px}
-button,a{touch-action:manipulation}button, .act{font-weight:600;font-size:.9rem}
-.actions{gap:9px}.act{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #cbdcd7;border-radius:10px;min-height:42px;padding:8px 15px;background:white;text-decoration:none;color:var(--ink);cursor:pointer}
-.act:hover{background:#eaf3f0}.act svg{width:18px;height:18px;flex-shrink:0}.act.pri{background:#0a5a52;color:#fff;border-color:#0a5a52}.act.pri:hover{background:#083e40}
-.title{align-items:center}.title h1{font-size:clamp(1.9rem,3.1vw,2.65rem);letter-spacing:-.04em;font-weight:750;line-height:1.2}
-.title p{color:#476365;margin-top:8px;font-size:1rem}.title .yr{font-size:.9rem;letter-spacing:.06em;font-weight:600;color:#476866}
-.tabs{margin:20px 0 15px;gap:11px}
-.tabs button{padding:14px 16px;border-radius:14px;box-shadow:0 2px 0 #112f3520;font-weight:400}
-.tabs button.active{background:#0c514f;border-color:#0c514f;box-shadow:0 3px 0 #eda969}
-.tabs button b{font-size:1.22rem}.tabs button span{font-size:.9rem;white-space:nowrap;margin:4px 0 3px;opacity:.9}.tabs button strong{font-size:1.28rem}.tabs button em{font-size:.82rem}
-.topicons{display:flex;gap:8px}.hero{background:#0a4043;position:relative;overflow:hidden;padding:24px 28px;border-radius:18px}
-.hero .tag{font-weight:600;font-size:.83rem;letter-spacing:1.3px}.hero .large{font-size:2.12rem}.hero .right{min-width:193px;padding-left:26px}.hero h2{font-size:1.76rem;letter-spacing:-.02em}.hero p{max-width:680px;color:#e0f0ed;font-size:1rem}.hero>div:not(.pattern){position:relative;z-index:1}.hero .pattern{position:absolute;inset:0;opacity:.2;pointer-events:none;overflow:hidden}
-.pattern svg{position:absolute;right:6%;height:170%;top:-20%}
-.summarybar{display:flex;gap:14px 22px;align-items:center;flex-wrap:wrap;margin:12px 0 18px;font-size:.9rem;color:#476265}
-.summarybar b{color:var(--ink);font-weight:600;display:inline-block}.summarybar div{border-right:1px solid #cddbd6;padding-right:20px}.summarybar div:last-child{border:0;padding:0}
-.quick{background:#fff;display:flex;gap:0;flex-wrap:wrap;padding:4px;border-radius:11px;border:1px solid var(--line);width:fit-content}
-.quick button{background:transparent;color:var(--teal);border:0;border-radius:8px;padding:7px 17px}.quick button:hover{background:#e7f3ee}
-.control{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 10px}.control .act{font-size:.9rem}
-.daily{margin:24px 0 10px}h2{font-size:1.5rem}h3{font-size:1.13rem}.days{margin:12px 0 14px;gap:10px}
-.days button{font-weight:400;display:flex;flex-direction:column;align-items:flex-start;gap:3px;line-height:1.5}
-.days b{font-size:1rem}.days span{font-size:.88rem;margin:0;line-height:1.45}.days button.active{background:#e2f0ec;color:#114842;box-shadow:inset 0 0 0 1px #0a5a52;border-color:#0a5a52}
-.trip{gap:16px;grid-template-columns:1.07fr 1fr}.box{padding:20px 21px;border-radius:16px;box-shadow:0 2px 5px #092e3506}.side{padding:15px}.side .notice{margin-top:12px}.pin{grid-template-columns:55px 25px 1fr;gap:9px}.pin a{font-size:1.03rem}.pin p{font-size:1rem;color:#274748}.pin small{font-size:.84rem}.side .prices{gap:25px;margin-top:13px}.prices,.notice,.soft,small,.costnote,.refs,.rule,.alert{font-size:.9rem}.caption,.caption a{font-size:.75rem}.caption{padding:5px 0}.alert{margin:10px 0 16px}
-.flighthead{margin:25px 0 12px}.hero .tag,.kicker{letter-spacing:1.3px}.kicker{font-size:.81rem}.room .row{flex-wrap:wrap;gap:3px}.refs{gap:12px 19px}.refs a{font-size:.9rem}.refs{margin:10px 0 19px}.wide{display:flex;justify-content:space-between;align-items:center;gap:10px}.money{margin-top:13px}
-.foot{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center}
-.foot .soft{font-size:.82rem}.sub{font-size:.86rem;color:#4e6568}.caption span{max-width:100%}.toast{background:#083e40;color:#fff;position:fixed;bottom:24px;left:50%;transform:translateX(-50%);border-radius:14px;padding:12px 21px;z-index:10;box-shadow:0 6px 24px #0a141816;max-width:90%;width:max-content;pointer-events:none}
-dialog{border:0;border-radius:22px;width:min(435px,94vw);padding:23px 24px 26px;color:#133c3c;box-shadow:0 16px 80px #071a2340}
-dialog::backdrop{background:#0d2a34aa;backdrop-filter:blur(3px)}
-dialog .wide{margin-bottom:11px}dialog button#x{border:0;padding:3px 9px;font-size:23px;line-height:1.25;border-radius:7px}
-dialog .q{width:192px;height:192px;display:block;margin:4px auto 0;max-width:100%}
-dialog input{padding:10px;border:1px solid #cddfdc;border-radius:8px;background:#f4f8f7;font-size:14px;width:100%;margin:10px 0}
-dialog p{font-size:.9rem;color:#536f72}.sharebar{display:flex;justify-content:center;gap:8px;margin-top:3px}.sharebar .act{flex-grow:1}
-dialog .opts{display:grid;grid-template-columns:1fr 1fr;gap:5px}
-.opts button{padding:8px 10px;text-align:center;border-radius:10px}
-dialog .ct{text-align:center}
-#qcap{color:#224c4c;font-size:.9rem}.actions .act{white-space:nowrap}.view{align-items:center;justify-content:space-between;display:flex;gap:12px}
-}
-@media screen and (max-width:940px){
-main{padding:0 17px 35px}.tabs button{padding:11px 10px}.tabs{gap:7px}.tabs button b{font-size:1.1rem}.tabs button em{font-size:.76rem}.tabs button span{font-size:.8rem}.hero h2{font-size:1.5rem}.hero{padding:20px}.hero .right{min-width:148px;padding-left:18px}.title{align-items:flex-start;gap:6px}.title .yr{display:none}
-.daily{flex-direction:row;align-items:center}.trip{grid-template-columns:1fr}.summarybar{gap:10px 13px}.summarybar div{padding-right:12px}.days{gap:7px}.days button{padding:11px}.days b{font-size:.92rem}.side{position:static;order:0}.side .figure{max-height:480px}.hero .large{font-size:1.7rem}
-}
-@media screen and (max-width:620px){
-main{padding:0 13px 30px}.mast{font-size:.82rem;gap:7px;letter-spacing:.5px}.mast svg{width:27px;height:27px}.topbar{padding:10px 0;margin-bottom:16px;gap:6px}.topbar .act{min-height:38px;padding:7px 11px}.topbar .act svg{width:16px}.title h1{font-size:1.8rem}.title p{font-size:.91rem;margin-top:6px}
-.tabs{gap:7px;grid-template-columns:repeat(6,minmax(0,1fr));margin:14px 0 13px}.tabs button{grid-column:span 2;padding:9px 3px;border-radius:11px;text-align:center}.tabs button:nth-child(n+4){grid-column:span 3}.tabs button b{font-size:1.04rem}.tabs button strong{font-size:1.08rem}.tabs button span{font-size:.8rem;line-height:1.5;margin:3px 0 1px}
-.hero{gap:12px;padding:17px 16px}.hero .tag{font-size:.76rem;letter-spacing:.65px}.hero h2{font-size:1.38rem}.hero .right{padding:10px 0 0;font-size:.89rem}.hero p{font-size:.92rem;line-height:1.6}.hero .large{display:inline;font-size:1.48rem;margin:0 7px}.pattern svg{opacity:.75;right:-57%}.summarybar{display:grid;grid-template-columns:1fr 1fr;gap:5px 7px;font-size:.86rem;margin:12px 2px}.summarybar div{padding:0;border:none}.summarybar div:last-child{grid-column:1/-1}
-.control{gap:8px;flex-wrap:wrap}.quick{width:100%;display:grid;grid-template-columns:repeat(3,1fr);padding:3px}.quick button{text-align:center;padding:8px 1px}
-.control .act{font-size:.88rem;padding:6px 10px;min-height:38px}.daily{margin:19px 0 9px}.daily .act{font-size:.87rem;padding:6px 11px;min-height:38px}
-h2{font-size:1.32rem}.days{gap:6px}.days button{padding:10px;gap:5px}.days span{font-size:.87rem}.days b{font-size:.89rem}.box{padding:15px 14px}.side{padding:10px}.pin{grid-template-columns:47px 22px 1fr;gap:6px}.pin time{font-size:.9rem}.pin a,.pin p{font-size:.96rem}.pin small{font-size:.81rem}.pin .row{gap:0}.pin .num{width:21px}.caption,.caption a{font-size:.75rem}.matrix b{font-size:1.05rem}.matrix small{font-size:.81rem}.money .row{flex-wrap:wrap;gap:4px}
-.flighthead .act{padding:7px 9px;min-height:37px}.leg b{line-height:1.55}.room .row strong{font-size:.98rem}.foot .act{font-size:.87rem;padding:7px 12px}.notice,.alert{font-size:.92rem}.edit input{font-size:1rem}.side .prices{gap:15px}.summarybar div:last-child br{display:none}
-}
-@media screen and (max-width:369px){.title h1{font-size:1.55rem}.mast{font-size:.76rem}.hero .right{font-size:.8rem}.hero .large{font-size:1.36rem}.tabs button span{font-size:.75rem}.days b{font-size:.83rem}.pin{grid-template-columns:45px 20px 1fr}.pin a,.pin p{font-size:.9rem}.topbar .act{font-size:.83rem}}
-@media print{dialog,#toast{display:none!important}}
 
-.opts{grid-template-columns:1fr 1fr 1fr!important}.opts button{padding:8px 3px}#toast[hidden]{display:none}#share:not([open]){display:none}</style></head>
-<body><main id="app"></main><div id="paper"></div><dialog id="share" aria-labelledby="shheading"><div class="wide"><h3 id="shheading">分享旅行计划</h3><button id="x" aria-label="关闭" onclick="sh.close()">×</button></div><div class="opts"><button data-mode="0" onclick="changeShare(0)">全部城市</button><button data-mode="1" onclick="changeShare(1)">当前城市</button><button data-mode="2" onclick="changeShare(2)">当天</button></div><img class="q" alt="当前分享链接二维码" id="qr"><p class="ct" id="qcap"></p><input id="sharelink" aria-label="可分享网址" readonly onclick="this.select()"><div class="sharebar"><button id="copy" class="act pri" onclick="copyShare()">复制链接</button><button class="act" id="native" onclick="mobileShare()">系统分享</button></div><p id="msg" role="status" class="ct" style="margin-top:12px"></p></dialog><div hidden role="status" id="toast" class="toast"></div><noscript>请在浏览器中开启 JavaScript 查看地图，或直接查看各城市行程 PDF。<a href="output/pdf/sabah-new-year.pdf">亚庇</a> · <a href="output/pdf/penang-new-year.pdf">槟城</a> · <a href="output/pdf/hanoi-new-year.pdf">河内</a> · <a href="output/pdf/saigon-new-year.pdf">胡志明市</a> · <a href="output/pdf/macau-new-year.pdf">澳门</a></noscript>
+/* Shared travel list and individual city header */
+:root{--green:#075e52;--muted:#536c69;--hair:#dfe7e2;--dark:#163e3d;--bg:#f5f7f3}
+[hidden],dialog:not([open]){display:none!important}
+.ico{display:block;flex:none;width:20px;height:20px}
+.arrow{color:#688480;width:19px;height:19px}
+.picture{display:block;flex:none;width:64px;height:64px;border-radius:16px}
+.panel{border:1px solid var(--hair);border-radius:20px;background:white;box-shadow:0 4px 15px #1d3c3204}
+.cities{overflow:hidden}
+.columns,.destination{display:grid;grid-template-columns:minmax(245px,2fr) 1fr 1fr .74fr .86fr 19px;align-items:center;gap:14px;padding:0 25px}
+.columns{height:46px;background:#edf2ec;color:var(--muted);font-weight:500;font-size:13px}
+.columns span:last-child,.destination strong{text-align:right}
+.destination{text-decoration:none;color:var(--dark);min-height:97px;border-top:1px solid var(--hair)}
+.destination time,.length{font-size:15px;font-weight:500}
+.out span,.in span,.length span{display:none}
+.destination strong{font-size:22px;color:var(--green);letter-spacing:-.5px}
+.place,.name{display:flex;align-items:center;gap:16px}
+.name{gap:10px}
+.name b{font-size:21px}
+.permit{font-size:12px;color:#426e63;white-space:nowrap;border-radius:5px;background:#eaf4ee;padding:1px 6px;line-height:1.6;font-weight:500}
+.flavour{font-size:14px;display:block;color:var(--muted);margin-top:3px}
+.fine{margin:18px 3px;font-size:13px;color:var(--muted);line-height:1.8}
+@media screen{
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--dark);font-size:16px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1060px;padding:0 28px 38px}
+button,button:hover,button.active{padding:0;background:transparent;color:inherit;border:0;border-radius:0;transition:none}
+button,summary,a{touch-action:manipulation;-webkit-tap-highlight-color:#0954481f}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #da8d50;outline-offset:-3px}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+.bar,.logo,.share,.back,.intro,.choose,.lead,.travel,.section-label,.resources,.resources a,.wide,.sharebar,.opts,.breakdown summary,.map-toggle summary,.more>summary{display:flex;align-items:center}
+.bar,.intro,.lead,.section-label,.wide{justify-content:space-between}
+.bar{height:76px;position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--hair)}
+.logo,.share,.back{gap:10px;color:#104e47;font-weight:600;font-size:15px;text-decoration:none}
+.logo svg{width:31px}
+.logo span{font-weight:500;color:var(--muted);font-size:13px;margin-left:3px;padding-left:13px;border-left:1px solid #c7d4ca;line-height:1.2}
+.share{background:#fff;min-height:39px;font-size:14px;gap:7px;padding:7px 16px;border:1px solid #d4e1d8;border-radius:22px}
+.share .ico{width:17px;height:17px}
+.back{gap:4px;min-height:44px}
+.back .arrow{transform:rotate(180deg);color:inherit}
+.intro{margin:36px 0 25px;align-items:flex-end;gap:15px}
+h1{font-size:clamp(32px,3.4vw,42px);font-weight:700;line-height:1.27;outline:none;letter-spacing:-.8px}
+.intro p{margin-top:9px;color:var(--muted)}
+.choose,.opts{padding:4px;background:#e5ede6;border-radius:25px;gap:2px}
+.choose button,.opts button{font-size:14px;font-weight:600;color:#48645d;border-radius:20px;line-height:1.2;min-height:35px;padding:8px 20px;text-align:center}
+[aria-pressed="true"]:is(.choose button,.opts button){background:var(--green);color:#fff}
+@media(hover:hover){
+ .destination:hover,.day:hover,.more>summary:hover,.share:hover,.edit button:hover{background-color:#f0f8f4}
+ .destination:hover .arrow,.back:hover,.resources :is(a,button):hover{color:#008170}
+ .choose button[aria-pressed="false"]:hover,.opts button[aria-pressed="false"]:hover{background:#f4fcfa}
+}
+main:has(.lead){max-width:880px}
+.lead{margin:28px 0 19px;gap:14px}
+.lead .picture{width:78px;height:78px;border-radius:21px}
+.lead h1{font-size:34px}
+.lead p{color:var(--muted);margin-top:5px}
+.amt{text-align:right;font-size:14px;color:var(--muted);flex:none}
+.amt strong{font-size:26px;color:var(--green);display:inline-block;letter-spacing:-.5px}
+.travel{font-size:14px;gap:4px;justify-content:space-between;background:#e6efe9;color:var(--green);padding:11px 19px;border-radius:12px}
+.travel time{font-weight:600}
+.plan,.prep{margin-top:26px}
+.section-label,.prep h2{margin:0 2px 12px}
+h2{font-size:20px}
+.section-label span{font-size:13px;color:var(--muted)}
+.journey+.journey,.more+.more{border-top:1px solid var(--hair)}
+.day,.more>summary{width:100%;min-height:63px;padding:13px 22px;gap:15px;border-radius:12px;line-height:1.5;font-weight:600}
+.day{display:grid;align-items:center;grid-template-columns:57px 1fr 19px}
+.day time{font-weight:650;color:var(--green);font-size:15px}
+.day[aria-expanded=true],.more[open]>summary{color:var(--green);background:#edf6f1}
+summary .arrow{margin-left:auto}
+details>summary .arrow,.day .arrow{transform:rotate(90deg)}
+details[open]>summary .arrow,.day[aria-expanded=true] .arrow{transform:rotate(-90deg)}
+.more>summary{gap:12px;font-size:16px;min-height:58px}
+.more>summary .ico:first-child{color:var(--green)}
+.routebody,.inside{padding:0 24px 20px}
+.routebar{padding:10px 0 0}
+.map-toggle summary,.breakdown summary,.money summary{gap:8px;padding:10px 0;color:var(--green);font-size:15px;font-weight:600}
+.map-toggle .arrow,.breakdown .arrow{margin-left:0}
+.routetext,.hint,.bill{color:var(--muted);font-size:14px}
+.routetext{padding:3px 0 7px}
+.reason{padding-top:16px;font-size:15px}
+#day-context{font-size:14px;color:var(--muted);font-weight:500}
+.dot{display:none}
+.routebody:has(.map-toggle[open]) .dot{display:inline-block;vertical-align:2px;width:19px;height:19px;line-height:19px;margin-right:6px;text-align:center;background:#105f5c;color:white;border-radius:50%;font-size:12px;font-weight:600}
+.stop{display:grid;grid-template-columns:59px 1fr;gap:14px;padding:14px 0;border-top:1px solid #e8eeeb}
+.stop time{font-weight:600;color:#975332;font-size:15px}
+.stop a{font-size:16px;font-weight:650;color:var(--green);text-decoration:none}
+.jump{font-size:13px}
+.stop p{font-size:15px;color:#354f4d;line-height:1.7;margin-top:3px}
+.overnight{font-weight:600;margin:6px 0;border-radius:9px;background:#f3f6ed;padding:10px 14px;font-size:15px}
+.hint{margin:12px 0}
+.breakdown{border-top:1px solid var(--hair)}
+.bill{display:flex;gap:8px 20px;padding:8px 0;justify-content:space-between;border-top:1px solid var(--hair)}
+.bill span:last-child{text-align:right}
+.inside{overflow-wrap:anywhere}
+.inside .box,.inside .divider{padding:0;border:0;border-radius:0}
+.inside .double{gap:28px}
+.inside .leg{gap:9px}
+.inside .leg .no{min-width:64px}
+.inside .leg b{font-size:15px}
+.inside .leg small,.inside .soft,.inside .costnote,.inside .rule,.inside .alert,.alternative{font-size:14px}
+.inside .divider h3{display:none}
+.refs{font-size:14px;margin:12px 0;gap:10px 18px}
+.alternative{margin-top:14px;color:var(--muted)}
+.inside .money{margin-bottom:0}
+.matrix{margin:18px 0}
+.matrix b{font-size:18px}
+.matrix div{padding-left:7px}
+.money .row{flex-wrap:wrap;gap:5px}
+#estimate{font-weight:600}
+.edit{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.edit label{display:flex;align-items:center;justify-content:space-between;font-size:15px}
+.edit input{font-size:16px;width:110px}
+.edit button{padding:8px 16px;text-align:center;border:1px solid var(--hair);width:max-content;border-radius:11px;font-size:14px}
+.resources{justify-content:center;flex-wrap:wrap;gap:14px 28px;margin-top:25px}
+.resources a,.resources button{gap:6px;color:var(--muted);text-decoration:none;font-size:14px;min-height:40px}
+.resources .ico{width:17px}
+#share{border:0;box-shadow:0 12px 48px #0a3e3930;border-radius:21px;color:var(--dark);padding:22px;width:min(390px,92vw)}
+#share::backdrop{background:#072b2c75}
+#x{font-size:26px;font-weight:400;width:39px;height:39px;text-align:center;border-radius:50%}
+#shheading{font-size:19px}
+.opts{margin-top:14px}
+.opts button{padding:7px 2px;flex:1}
+.q{display:block;width:min(200px,55vw);margin:12px auto 4px}
+.ct{text-align:center;font-size:14px}
+#msg{color:var(--muted)}
+#sharelink{font-size:14px;width:100%;border:1px solid var(--hair);border-radius:10px;padding:9px 12px;margin:16px 0 10px}
+.sharebar{gap:8px}
+.act{flex:1;padding:10px;background:#e6efe9;border-radius:12px;text-align:center;font-weight:600;font-size:15px}
+.pri{background:var(--green);color:#fff}
+}
+
+
+@media screen and (max-width:940px){
+ .columns,.destination{grid-template-columns: minmax(215px,2fr) 1fr 1fr .75fr .86fr 16px;gap:10px;padding:0 16px}
+ .destination time,.length{font-size:14px}
+ .destination strong{font-size:19px}
+ .picture{width:52px;height:52px;border-radius:13px}
+ .place{gap:11px}
+ .flavour{font-size:13px}
+ main{padding:0 20px 32px}
+ .inside .double{gap:19px}
+ .travel{font-size:13px}
+}
+@media screen and (max-width:815px){
+ html{scroll-padding-top:65px}
+ .bar{height:61px}
+ .intro{display:grid;grid-template-columns:1fr auto;align-items:center;gap:7px 2px;margin:24px 0 17px}
+ .intro>div:first-child{display:contents}
+ .intro h1{font-size:30px}
+ .intro p{font-size:14px;grid-area:2/1/3/-1;margin-top:0}
+ .choose{padding:3px}
+ .choose button{min-height:33px;font-size:13px;padding:6px 13px}
+ .columns{display:none}
+ .destination{grid-template-columns:1fr auto 14px;gap:3px 10px;grid-template-areas:"city amount next" "city duration next" "times times next";padding:15px 17px;min-height:0}
+ .destination:first-of-type{border-top:0}
+ .destination .place{grid-area:city;gap:12px}
+ .destination .arrow{grid-area:next;width:16px}
+ .destination strong{grid-area:amount;align-self:end}
+ .destination .length{grid-area:duration;text-align:right;align-self:start}
+ .destination .times{grid-area:times;white-space:nowrap;color:var(--muted);font-size:13px;padding-left:64px}
+ .destination .times time{font-size:inherit;font-weight:400}
+ .destination .times span,.length span{display:inline}
+ .destination .out::after{content:" → ";margin:0 2px;color:#719084}
+ .length{font-size:13px;color:var(--muted)}
+ .name b{font-size:19px}
+ .name{gap:7px}
+ .fine{font-size:13px;margin:15px 2px}
+ .panel{border-radius:16px}
+ .routebody,.inside{padding:0 16px 15px}
+ .day,.more>summary{padding:14px 16px}
+ .day{grid-template-columns:46px 1fr 17px;gap:12px}
+ .lead .picture{width:64px;height:64px;border-radius:16px}
+ .lead h1{font-size:30px}
+ .lead p{font-size:15px}
+ .amt strong{font-size:22px}
+ .edit{grid-template-columns:1fr}
+}
+@media screen and (max-width:600px){
+ main{padding:0 14px 24px}
+ .logo{gap:8px;font-size:14px}
+ .logo svg{width:27px}
+ .logo span{font-size:12px;padding-left:10px;margin-left:2px}
+ .share{min-height:36px;font-size:13px;padding:6px 12px}
+ .intro{margin-top:19px}
+ .intro h1{font-size:27px}
+ .choose button{padding:6px 11px}
+ .intro p{font-size:13px}
+ .destination{gap:4px 6px;padding:14px 12px}
+ .destination .place{gap:10px}
+ .picture{width:46px;height:46px}
+ .destination .times{padding-left:56px}
+ .destination strong{font-size:18px}
+ .permit{font-size:11.5px;padding:1px 5px}
+ .flavour{font-size:13px;margin-top:2px}
+ .name b{font-size:18px}
+ .lead{margin:21px 1px 16px;gap:7px;display:grid;grid-template-columns:1fr auto}
+ .lead .place,.lead .place>div{display:contents}
+ .lead .picture{display:none}
+ .lead h1{font-size:28px}
+ .lead .name{grid-column:1;align-self:end;gap:9px}
+ .lead p{grid-row:2;grid-column:1;margin-top:0;font-size:14px;line-height:1.5}
+ .lead .amt{display:contents}
+ .amt>div{align-self:end;font-size:13px}
+ .amt strong{font-size:20px}
+ .amt span{font-size:13px;align-self:start}
+ .travel{padding:10px 12px;gap:4px;line-height:1.7;font-size:12px}
+ .travel time{display:block;font-size:14px}
+ .plan,.prep{margin-top:21px}
+ h2{font-size:18px}
+ .section-label span{font-size:12px}
+ .day,.more>summary{font-size:15px;min-height:57px;padding:13px 12px}
+ .day{grid-template-columns:42px 1fr 16px;gap:9px}
+ .day time{font-size:14px}
+ .day span{text-wrap:pretty}
+ .stop{grid-template-columns:44px minmax(0,1fr);gap:10px}
+ .stop time,.stop p,.overnight{font-size:14px}
+ .hint,.bill,.routetext{font-size:13px}
+ .bill{flex-direction:column;gap:1px}
+ .bill span:last-child{text-align:left}
+ .caption{font-size:11px}
+ .resources{gap:4px 15px;margin-top:16px}
+ .resources a,.resources button{font-size:13px}
+ .resources button{display:none}
+ .money h3{width:100%}
+ .matrix small{font-size:12px}
+ .matrix b{font-size:16px}
+ #estimate{font-size:14px}
+ .inside .leg b{font-size:14px}
+ .inside .leg .no{min-width:55px}
+ .room .row{flex-wrap:wrap}
+ .inside,.routebody{padding-left:13px;padding-right:13px}
+}
+@media screen and (max-width:390px){
+ .destination .place{gap:8px}
+ .picture{width:42px;height:42px;border-radius:11px}
+ .destination .times{padding-left:50px}
+ .flavour{font-size:12.5px}
+ .destination{gap:4px 4px;padding:14px 9px}
+ .choose button{padding:6px 9px}
+ .day{font-size:14.5px}
+ .lead p{font-size:13px}
+}
+@media screen and (max-width:365px){
+ main{padding:0 10px 24px}
+ .intro h1{font-size:23px}
+ .intro p,.length,.flavour,.destination .times,#day-context{font-size:12px}
+ .intro p{letter-spacing:-.25px}
+ .picture{display:none}
+ .destination{padding:13px 12px}
+ .destination .times{padding-left:0}
+ .name b{font-size:17px}
+ .destination strong{font-size:17px}
+ .destination .place{gap:0}
+ .travel{font-size:11px;padding:9px 6px}
+ .travel time{font-size:13px}
+ .day,.more>summary{padding:12px 9px}
+ .day{gap:5px;font-size:14px}
+ .lead h1{font-size:24px}
+ .lead p{grid-column:1/-1}
+ .amt span{display:none}
+ .amt strong{font-size:18px}
+ .inside .leg{flex-wrap:wrap}
+}
+@media screen and (min-width:816px),print{.times{display:contents}}
+@media print{
+ dialog,.summaryprint .arrow{display:none!important}
+ .summaryprint .cities{margin-top:30px}
+ .summaryprint .picture{display:none}
+ .summaryprint .columns,.summaryprint .destination{grid-template-columns:2fr 1.2fr 1.2fr 1fr 1fr;gap:10px;padding:0 12px}
+ .summaryprint .destination strong,.summaryprint .name b{font-size:16px}
+ .summaryprint .flavour,.summaryprint .destination time,.summaryprint .length,.summaryprint .columns{font-size:12px}
+}
+
+
+</style></head>
+<body><main id="app"></main><div id="paper"></div><dialog id="share" aria-labelledby="shheading"><div class="wide"><h3 id="shheading">分享旅行计划</h3><button id="x" aria-label="关闭" onclick="sh.close()">×</button></div><div class="opts"><button data-mode="0" onclick="changeShare(0)">全部城市</button><button data-mode="1" onclick="changeShare(1)">当前城市</button><button data-mode="2" onclick="changeShare(2)">当天</button></div><img class="q" alt="当前分享链接二维码" id="qr"><p class="ct" id="qcap"></p><input id="sharelink" aria-label="可分享网址" readonly onclick="this.select()"><div class="sharebar"><button id="copy" class="act pri" onclick="copyShare()">复制链接</button><button class="act" id="native" onclick="mobileShare()">系统分享</button></div><p id="msg" role="status" class="ct" style="margin-top:12px"></p></dialog><noscript>请在浏览器中开启 JavaScript 查看地图，或直接查看各城市行程 PDF。<a href="output/pdf/sabah-new-year.pdf">亚庇</a> · <a href="output/pdf/penang-new-year.pdf">槟城</a> · <a href="output/pdf/hanoi-new-year.pdf">河内</a> · <a href="output/pdf/saigon-new-year.pdf">胡志明市</a> · <a href="output/pdf/macau-new-year.pdf">澳门</a></noscript>
 <script>
 const C={"KK":{"tag":"KK","cn":"亚庇","en":"KOTA KINABALU","headline":"把跨年夜留给马努干岛","what":"喜欢海岛就选这条。上午上岛，等日游客走后在海边吃晚餐，元旦还能看一回清晨的海。","stay":"市区 2 晚 ＋ 海岛 1 晚","x":1.6052652700858816,"unit":"RM","poi":{"air":["亚庇机场",116.05074,5.92441,"Kota Kinabalu International Airport Terminal 1"],"h":["亚洲城酒店",116.073185,5.975957,"Cititel Express Kota Kinabalu"],"yee":["加雅街茶室",116.07647,5.98233,"Gaya Street near Yee Fung Laksa Kota Kinabalu"],"beach":["丹绒亚路",116.04655,5.94786,"Tanjung Aru Beach Kota Kinabalu"],"sea":["大茄来",116.07293,5.97485,"Welcome Seafood Restaurant Asia City Kota Kinabalu"],"pier":["丝绸港码头",116.05608,5.96731,"Sutera Harbour Marina Kota Kinabalu"],"jet":["岛上栈桥",116.0064,5.97533,"Manukan Island Jetty Sabah"],"is":["马努干度假村",116.00843,5.97582,"Sutera Sanctuary Lodges Manukan Island"],"g":["加雅街",116.077,5.98356,"Gaya Street Kota Kinabalu"],"sur":["曙光广场",116.07714,5.98749,"Suria Sabah Shopping Mall Kota Kinabalu"],"mos":["水上清真寺",116.10768,5.99579,"Masjid Bandaraya Kota Kinabalu"],"ima":["依玛歌商场",116.06633,5.97073,"Imago Shopping Mall Kota Kinabalu"]},"days":[{"date":"12.30 周三","index":0,"title":"到埠吃叻沙，海边等日落","bed":"亚洲城 · Cititel Express","hint":"清晨落地先寄存，房间未好就推迟午休。提前入住未计费。12.31 只带过夜包，确认酒店能否跨夜寄存大箱。","items":[["08:45","h","入境、取箱、进城",[25,30,0],"机场到市区平峰 Grab 约 RM20–30，预留 20–35 分钟。10:30 前后先寄存行李，在亚洲城吃咖椰吐司和半熟蛋。"],["11:30","yee","加雅街茶室午餐",[45,10,0],"怡丰通常周二、周三休息。今天在加雅街其他茶室点叻沙或牛杂面，两人连饮料预留 RM45。想吃怡丰可在周六再来。"],["14:00","h","留出两小时休息",[0,0,0],"办好入住再小睡，和前台确认次日接送及退房后能否代存大箱，单独理一只过夜包。"],["16:00","beach","丹绒亚路第一海滩",[25,25,0],"打车留 30–45 分钟，在海滩北段买椰子。17:30 前找好位置，日落后再等十分钟看晚霞。"],["19:00","sea","大茄来吃海鲜",[150,30,0],"两人预留 RM150。称重后确认每公斤单价和含加工费总价，再点奶油虾、蔬菜和贝类。饭后步行回酒店。"]],"pins":["h","yee","beach","sea"],"values":[245,95,0],"dots":[[495,128,495,128,523,111,123],[525,70,525,70,553,53,123],[255,382,255,382,283,365,102],[493,138,508,175,536,158,81]],"ruler":[81,"1 km"],"map":"assets/map-KK-1.webp"},{"date":"12.31 周四","index":1,"title":"马努干的白沙滩与跨年夜","bed":"马努干岛 · 沙滩双床套房","hint":"住一晚，向酒店确认 10:30 去、元旦 12:00 回的定班船。仅双早和往返船含在房价内。公园费按两天预留，若只收一天可少付 RM50。","items":[["08:20","h","吃早餐、退房",[30,0,0],"大箱寄存需前台同意。护照、防晒、泳衣、干衣和充电宝随身带，相机装防水袋。"],["09:15","pier","打车到丝绸港码头",[0,25,0],"到 Sutera Harbour Marina & Country Club 柜台报到，目标 10:30 定班船。房型含往返船，市区到码头需另叫车。"],["11:00","jet","栈桥看鱼、海边散步",[0,0,50],"抵岛后按外籍成人每人每天 RM25 预留公园费，备卡或电子钱包。寄包后去栈桥看鱼。"],["12:00","is","岛上午饭、午休",[120,0,0],"午餐自理，按每人 RM60 预算。餐后在树荫下休息。15:00 至 15:30 到前台办理入住。"],["15:00","is","入住、近岸浮潜或游泳",[0,0,80],"办入住后再下水。两人装备租金预留 RM80，套餐未含水上项目。只在指定开放区域活动。"],["17:00","is","晚霞、岛上跨年晚餐",[210,0,0],"沿岸看日落。两人晚餐预留 RM160，饮料 RM50。未见确定的倒数派对，跨年特别餐另向餐厅确认。"]],"pins":["h","pier","jet","is"],"values":[360,25,130],"dots":[[675,189,675,189,524,172,123],[529,263,529,263,557,246,123],[105,194,105,194,54,130,102],[122,190,157,190,185,173,144]],"ruler":[77,"1 km"],"map":"assets/map-KK-2.webp"},{"date":"01.01 周五","index":2,"title":"海岛慢早晨，回城逛夜市","bed":"亚洲城 · Cititel Express","hint":"留够退房和登船时间。若船班推迟至 14:00，回市区后取消按摩。当天公园费为预留款。","items":[["08:00","is","海边早餐、散步",[0,0,50],"房费含两份早餐。海边散步，冲洗、打包。若只按入岛日收公园费，今天的 RM50 可免。"],["11:00","jet","退房、等返程船",[0,0,0],"12:00 前退房。目标搭乘中午返航的定班船，提前到栈桥等候，最终时间以接待方确认为准。"],["12:30","pier","丝绸港打车回城",[0,25,0],"回到丝绸港后自费叫车返回亚洲城，先寄放过夜包，午餐后再办入住。"],["13:30","h","午饭和足底按摩",[55,0,140],"午餐选生肉面或干捞面。足部按摩 60 分钟按每人 RM70 预留，市区同类项目有 RM62 起的报价。"],["17:30","g","加雅街夜市",[80,12,0],"周五、周六通常 18:00 至午夜出摊。元旦如有调整就改去附近餐厅。两人小吃与饮料预留 RM80。"],["20:30","h","回酒店休息",[0,12,0],"次日仍有大半天，今晚早点休息，泳衣摊开晾干。"]],"pins":["is","jet","pier","h","g"],"values":[135,49,190],"dots":[[121,223,121,223,149,206,144],[105,227,80,252,29,280,102],[506,292,506,292,534,275,123],[644,222,644,222,493,205,123],[675,160,675,160,566,143,81]],"ruler":[73,"1 km"],"map":"assets/map-KK-3.webp"},{"date":"01.02 周六","index":3,"title":"清真寺倒影与市区最后半天","bed":"夜航 · 1 月 3 日到上海","hint":"若真想看大王花，只有花期和包车返城时间都确认后才考虑替换白天行程。山路有变数，最好 16:30 前回市区。","items":[["08:00","h","早餐、退房寄存",[35,0,0],"吃鱼丸粉和咖啡，带上能遮肩盖膝的衣物。把大箱留在前台，下午回取。"],["09:00","mos","水上清真寺",[0,25,30],"周六上午常规开放 08:00–12:00，需登记。每人门票 RM5、罩袍 RM5–10，双人按上限 RM30。礼拜期间服从现场安排。"],["10:45","sur","曙光广场与海边",[70,20,0],"乘车到 Suria Sabah，看海湾和远处岛屿，在商场吃午饭，顺路买当地咖啡。"],["14:00","ima","依玛歌商场",[35,15,0],"打车逛本地品牌和超市，喝杯下午茶。下雨就多留一会儿，购物另计。"],["17:00","h","提前吃晚饭、拿行李",[55,12,0],"回酒店附近简单吃饭。18:15 前取好行李，避开临出发才找车。"],["18:15","air","前往亚庇机场",[0,40,0],"预留堵车和叫车时间，19:30 前进航站楼，办理托运。22:30 直飞，次日 03:00 抵达浦东。"]],"pins":["h","mos","sur","ima"],"values":[195,112,30],"dots":[[219,317,219,317,247,300,123],[646,70,646,70,495,53,123],[268,173,268,173,296,156,102],[134,382,134,382,162,365,123]],"ruler":[112,"1 km"],"map":"assets/map-KK-4.webp"}],"refs":[["携程单人往返","https://flights.ctrip.com/international/search/round-SHA-BKI?adult=1&cabin=y&depdate=2026-12-30_2027-01-02"],["携程双人往返","https://flights.ctrip.com/international/search/round-SHA-BKI?adult=2&cabin=y&depdate=2026-12-30_2027-01-02"],["首晚市区","https://hotels.ctrip.com/hotels/detail/?hotelId=706259&checkIn=2026-12-30&checkOut=2026-12-31&adult=2&children=0&room=1"],["跨年岛宿","https://hotels.ctrip.com/hotels/detail/?hotelId=688355&checkIn=2026-12-31&checkOut=2027-01-01&adult=2&children=0&room=1"],["末晚市区","https://hotels.ctrip.com/hotels/detail/?hotelId=706259&checkIn=2027-01-01&checkOut=2027-01-02&adult=2&children=0&room=1"],["船班及入园","https://www.traveloka.com/en-sg/hotel/malaysia/sutera-sanctuary-lodges-at-manukan-island--108247"],["岛上餐价参考","https://restaurantguru.com/Arang-Restaurant-Kota-Kinabalu"],["一日游船","https://jesseltonpoint.com.my/islands/manukan/"],["住岛套餐","https://borneocalling.com/tour/2d1n-manukan-island-beach-suite-stay/"],["水上清真寺","https://sabahtourism.com/destination/city-mosque/?locale=en"],["大王花中心","https://sabahtourism.com/destination/rafflesia-information-centre/"],["马来西亚入境卡","https://imigresen-online.imi.gov.my/mdac/main"],["中马免签","https://my.china-embassy.gov.cn/chn/fwzc/lsyw/lsbh/lstx/202607/t20260723_11990204.htm"],["度假村官网","https://suterasanctuarycollection.com/destinations/manukan-island/"],["快艇时间参考","https://www.klook.com/hotels/detail/60678-sutera-sanctuary-at-manukan-island/"],["国家公园票价","https://www.sabahparks.org.my/tunku-abdul-rahman-park"],["码头票价","https://jesseltonpoint.com.my/islands/manukan/"],["加雅街夜市","https://sabahtourism.com/article/gaya-street-the-sensational-weekend-street/?locale=zh_cn"],["怡丰营业日","https://www.sabahtravel.com/articles/post/top-restaurants-in-kk-that-you-should-try"],["机场车费","https://www.themalaysianguide.com/practical/kota-kinabalu-airport-transfer/"],["按摩价目参考","https://www.misslobang.my/article/massage-reflexology-prices-kota-kinabalu"],["海鲜价格参考","https://www.misslobang.my/article/best-seafood-restaurants-kota-kinabalu-2026"],["人民币汇率","https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=546877760"]],"rooms":[["12.30、01.01","Cititel Express Kota Kinabalu","¥513","市区有窗大床，无早。两晚分别 ¥261.41、¥252.02，含旅游税，不可取消。"],["12.31","马努干岛 · Sutera Sanctuary","¥1,308","双床套房 ¥1,308.01，含双早、定班往返船、旅游税，不可取消。午晚餐、入园和接驳另计。"]],"flights":[["12.30","AK1517","浦东 T2","04:05","亚庇 T1","08:45","01:05 前到浦东，29 日深夜出门。"],["01.02","AK1516","亚庇 T1","22:30","浦东 T2","01.03 03:00","18:15 离开市区，19:30 前到机场。"]],"plane":6305,"lug":757,"fx":"携程 · 亚航。一人无托运 ¥2,774，另一人往返各含 20 kg 托运 ¥3,531。两张往返票合计 ¥6,305，人均 ¥3,152.5。","hotel":1821,"entry":0,"play":"约 39 小时 · 2 个整天","tip":"12.30 10:30 至 1.2 18:15，扣首日补觉和船车接驳。凌晨到沪，1.3 留作休息。","risk":"岛上房型另收可退押金 RM200。船班须确认，跨年餐有无强制加价尚未核实。可取消房型 ¥1,607.97，12.28 当地 22:00 前可免费取消。","other":"海况允许时，也可住市区，从临时南码头当天往返。两人船费及码头费 RM96、公园费 RM50。原 RM1,310 住岛套餐需询价，未计入本方案。","name":"sabah","sums":[1501,451,562],"total":10640,"policy":"中国普通护照短期旅游免签。确保护照有效期在 6 个月以上，两人各自在抵达前 3 天内免费填写 MDAC，留存回执、往返票和住宿凭证。","rate":"RM1 ≈ ¥1.605"},"PG":{"tag":"PG","cn":"槟城","en":"PENANG","headline":"老城吃小摊，海滨看烟花","what":"最适合兼顾休息和跨年气氛。三晚住同一家酒店，白天逛山城和骑楼，跨年去海边。","stay":"乔治市连住 3 晚","x":1.6052652700858816,"unit":"RM","poi":{"air":["槟城机场",100.27686,5.29714,"Penang International Airport"],"h":["光大附近酒店",100.329889,5.412361,"Cititel Express Penang"],"art":["壁画街",100.3382,5.41467,"Children on a Bicycle Armenian Street Penang"],"chew":["姓周桥",100.34003,5.41197,"Chew Jetty Penang"],"food":["汕头街",100.3327,5.41615,"Kimberley Street Food Night Market Penang"],"hill":["升旗山下站",100.2777,5.4085,"Penang Hill Lower Station"],"top":["升旗山顶",100.269,5.4245,"Penang Hill Upper Station"],"kek":["极乐寺",100.2734,5.39975,"Kek Lok Si Temple Penang"],"light":["海滨倒数",100.31799,5.37008,"Light Promenade The Waterfront Shoppes Penang"],"man":["侨生博物馆",100.34113,5.41779,"Pinang Peranakan Mansion Penang"],"cen":["煎蕊摊",100.33062,5.41712,"Penang Road Famous Teochew Chendul"],"fort":["旧关仔角",100.34433,5.42045,"Esplanade Penang Fort Cornwallis"],"new":["纽冷街",100.32654,5.41487,"New Lane Street Foodstalls Penang"],"market":["吉灵万山",100.33184,5.41782,"Chowrasta Market Penang"]},"days":[{"date":"12.30 周三","index":0,"title":"走进乔治市，先看骑楼与海墘","bed":"乔治市 · Cititel Express","hint":"如果入境晚，优先保留壁画和晚饭。姓周桥是居民区，天晚就挪到元旦上午，别进私人栈道。","items":[["14:30","h","入境、取箱、Grab进城",[0,50,0],"乔治市机场接送平峰约 RM20–30，高峰约 RM35–50。按 35–60 分钟车程，约 16:30 到酒店。"],["16:50","art","本头公巷的老店与壁画",[15,0,0],"沿骑楼步行约 15 分钟，找到《姐弟共骑》。别在一面墙前久等，转角有更多老招牌和手艺铺。"],["17:35","chew","姓周桥的水上人家",[0,0,0],"步行去木栈桥，看船只、海峡和高脚屋。控制在 25 分钟，按现场开放时间离开。"],["18:30","food","汕头街小吃接力",[65,0,0],"溜达回老城，分一份炒粿条、鸭粥粿汁和四果汤。摊位轮休就沿街换，饭后步行回酒店。"]],"pins":["h","art","chew","food"],"values":[80,50,0],"dots":[[105,322,105,322,133,305,144],[572,192,572,192,600,175,81],[675,344,675,344,566,327,81],[263,108,263,108,291,91,81]],"ruler":[101,"200 m"],"map":"assets/map-PG-1.webp"},{"date":"12.31 周四","index":1,"title":"清早上升旗山，午夜等海滨烟花","bed":"乔治市 · Cititel Express","hint":"缆车队伍长可改快速通道，两人来回多 RM80。晚上在 The Waterfront Shoppes 看烟花，预留 45–60 分钟散场。未计付费席或跨年套餐。","items":[["06:50","hill","打车到升旗山下站",[25,32,0],"买点早餐带走，约 07:30 到山脚。优先买往返票，跨年当天尽早上山。"],["07:40","top","缆车上山看海峡",[15,0,80],"缆车一般 06:30 开始运行。外籍成人标准往返 RM40，快速通道 RM80。上山看乔治市和海峡，10 点左右下山。"],["10:45","kek","亚依淡午饭、极乐寺",[45,15,36],"亚依淡市场知名叻沙摊通常只开周末，今天改吃附近面档。极乐寺 08:30–17:30，主殿免费。两人塔票和往返斜梯按 RM36 预留。"],["14:00","h","回酒店睡午觉",[0,35,0],"换衣、午睡两三个小时。不要在这个时段穿城去北岸，晚上会很累。"],["17:45","light","海滨吃饭、找好位置",[120,42,0],"打车到 Gelugor 的 The Waterfront Shoppes。先吃晚饭，再走到 Light Promenade，先约好走散集合点。"],["19:00","light","现场音乐与零点烟花",[25,70,0],"主办方公布 12 月 31 日 19:00 至 1 月 1 日 00:30 有演出、市集及约 8 分钟跨年烟花。预留 RM70 散场叫车。"]],"pins":["hill","top","kek","h","light"],"values":[230,194,116],"dots":[[266,162,266,162,294,145,123],[216,70,216,70,244,53,102],[241,212,241,212,269,195,81],[564,140,564,140,592,123,144],[496,382,496,382,524,365,102]],"ruler":[103,"2 km"],"map":"assets/map-PG-2.webp"},{"date":"01.01 周五","index":2,"title":"娘惹大宅、海风和一整天小吃","bed":"乔治市 · Cititel Express","hint":"今天主要靠步行，正午太阳大就打车。若大宅假期临时调时，把煎蕊和咖啡馆挪到前面。","items":[["10:00","cen","迟早餐和潮州煎蕊",[45,0,0],"槟榔律煎蕊总店常规 09:00–18:30。先在周边吃福建虾面，再分一碗椰浆煎蕊。"],["11:30","man","侨生博物馆",[0,14,60],"官网列明公共假日 09:30–17:30，成人票 RM30。可询问免费讲解。馆内禁止摄影、录像和饮食。"],["13:15","man","小印度午餐与咖啡",[80,0,0],"大宅旁就是小印度，点香蕉叶咖喱和拉茶。午后坐进骑楼咖啡馆，慢慢等太阳弱下来。"],["16:00","fort","旧关仔角海边散步",[20,0,0],"走到康华丽斯堡外围，沿海堤看轮船和殖民时期建筑，城堡不入内。天气热就买杯饮料坐一会儿。"],["18:30","new","纽冷街夜市",[70,18,0],"纽冷街通常周三休，周五傍晚可去。小吃多为 RM5–10 一份，两人预留 RM70，含蚝煎、沙爹和饮料。"]],"pins":["cen","man","fort","new"],"values":[215,32,60],"dots":[[236,243,236,243,264,226,81],[572,222,572,222,600,205,123],[675,136,675,136,545,119,102],[105,316,105,316,133,299,81]],"ruler":[87,"300 m"],"map":"assets/map-PG-3.webp"},{"date":"01.02 周六","index":3,"title":"菜市场收尾，晚上回上海","bed":"当晚到上海 · 1 月 3 日休息","hint":"机场在岛南。周六先按一小时车程留余量，若软件显示拥堵就提前走，不再绕去北岸。","items":[["08:25","market","吉灵万山早市",[45,0,0],"步行逛 Chowrasta Market，吃豆蔻饮配咖椰烤面包，挑白咖啡、豆沙饼。伴手礼另计。"],["10:15","h","回酒店收拾行李",[0,0,0],"办退房，确认托运额和航站楼。行李已含 20 kg 的话不再重复购买。"],["11:00","air","打车去机场、午饭",[65,55,0],"12:30 前在机场办托运，留时间吃午饭。春秋 15:30 起飞，20:55 落地浦东。"]],"pins":["market","h","air"],"values":[110,55,0],"dots":[[461,70,461,70,489,53,102],[456,84,456,119,484,102,144],[319,382,319,382,347,365,102]],"ruler":[116,"5 km"],"map":"assets/map-PG-4.webp"}],"refs":[["携程单人往返","https://flights.ctrip.com/international/search/round-SHA-PEN?adult=1&cabin=y&depdate=2026-12-30_2027-01-02"],["携程双人往返","https://flights.ctrip.com/international/search/round-SHA-PEN?adult=2&cabin=y&depdate=2026-12-30_2027-01-02"],["三晚房价","https://hotels.ctrip.com/hotels/detail/?hotelId=1684336&checkIn=2026-12-30&checkOut=2027-01-02&adult=2&children=0&room=1"],["跨年烟花","https://www.thewaterfrontshoppes.com.my/discover/countdown-by-the-water/"],["升旗山缆车","https://www.penanghill.gov.my/index.php/en/tickets"],["侨生博物馆","https://www.pinangperanakanmansion.com.my/"],["马来西亚入境卡","https://imigresen-online.imi.gov.my/mdac/main"],["中马免签","https://my.china-embassy.gov.cn/chn/fwzc/lsyw/lsbh/lstx/202607/t20260723_11990204.htm"],["极乐寺开放时间","https://mypenang.gov.my/view_directory.php?id=c2pkMG9tMEw2UUwzUk1hVTNWV3ZXZz09"],["极乐寺电梯参考","https://where2go.com.my/penang/attractions/kek-lok-si-temple/"],["亚依淡摊位","https://www.visitpenang.com/guides/air-itam-food-guide"],["煎蕊营业时间","https://chendul.my/locate-us/"],["机场车程与费用","https://www.themalaysianguide.com/practical/penang-airport-transfer/"],["夜市价格参考","https://www.penang-mutiara.com.my/hawker-food-guide/"],["人民币汇率","https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=546877760"]],"rooms":[["12.30 至 01.02","Cititel Express Penang","¥928","有窗标准双床房，14㎡，无早。携程 ¥918.81 含旅游税，另付文化遗产费 RM6（约 ¥9.60）。12.27 当地 18:00 前可免费取消。"]],"flights":[["12.30","9C7259","浦东 T2","08:30","槟城","14:30","05:30 前到浦东，建议预约早班车。"],["01.02","9C7260","槟城","15:30","浦东 T2","20:55","11:00 离开酒店，12:30 前到机场。"]],"plane":4824,"lug":370,"fx":"携程 · 春秋航空。一人无托运 ¥2,227，另一人往返各含 20 kg 托运 ¥2,597。两张往返票合计 ¥4,824，人均 ¥2,412。","hotel":928,"entry":0,"play":"约 30 小时 · 2 个整天","tip":"12.30 16:30 至 1.2 11:00。元旦上午睡晚一点，1.3 整天可以在上海休息。","risk":"春秋无托运票只含 1 件 7 kg 手提行李，尺寸上限 40 × 30 × 20 cm。两人共用的大箱子交由买了 20 kg 票的那位托运。","other":"这次不加兰卡威。只有两个完整白天，拿半天去机场、候机和换酒店，会挤掉跨年午休或元旦老城慢游。","name":"penang","sums":[1019,531,283],"total":7585,"policy":"中国普通护照短期旅游免签。确保护照有效期在 6 个月以上，两人各自在抵达前 3 天内免费填写 MDAC，留存回执、往返票和住宿凭证。","rate":"RM1 ≈ ¥1.605"},"HN":{"tag":"HN","cn":"河内","en":"HANOI","headline":"还剑湖倒数，老城里慢慢吃","what":"看重街巷、咖啡和在地文化就选河内。住在湖边，跨年步行回去，元旦睡醒再去西湖。","stay":"还剑湖老城连住 3 晚","x":0.2613238141778622,"unit":"千盾","poi":{"air":["内排机场",105.795,21.219,"Noi Bai International Airport Terminal 2"],"h":["朝圣者酒店",105.848487,21.031601,"The Pilgrim Boutique 31 Hang Manh Hanoi"],"pho":["牛肉粉",105.84885,21.03047,"Pho 10 Ly Quoc Su Hanoi"],"cat":["圣约瑟教堂",105.84886,21.02865,"St Joseph Cathedral Hanoi"],"lake":["还剑湖",105.852,21.032,"Dong Kinh Nghia Thuc Square Hanoi"],"ng":["玉山祠",105.85238,21.03073,"Ngoc Son Temple Hanoi"],"lit":["文庙",105.8355,21.027,"Temple of Literature Hanoi"],"hoa":["火炉监狱",105.84651,21.02542,"Hoa Lo Prison Relic Hanoi"],"bun":["烤肉米线",105.84807,21.03233,"Bun Cha Dac Kim Hanoi"],"pu":["木偶剧场",105.85345,21.03171,"Thang Long Water Puppet Theatre Hanoi"],"fish":["炸鱼锅",105.84599,21.03329,"Cha Ca Thang Long Duong Thanh Hanoi"],"west":["镇国寺",105.8368,21.04786,"Tran Quoc Pagoda Hanoi"],"ci":["升龙皇城",105.8403,21.03628,"Imperial Citadel of Thang Long Hanoi"],"egg":["讲咖啡",105.85462,21.03361,"Cafe Giang 39 Nguyen Huu Huan Hanoi"],"mar":["同春市场",105.84967,21.03825,"Dong Xuan Market Hanoi"],"ban":["法棍摊",105.84869,21.03608,"Banh Mi 25 Hanoi"],"wm":["妇女博物馆",105.8516,21.02335,"Vietnamese Women's Museum Hanoi"],"op":["河内大剧院",105.85784,21.0242,"Hanoi Opera House Hanoi"]},"days":[{"date":"12.30 周三","index":0,"title":"牛肉粉开场，傍晚看水上木偶","bed":"还剑湖 · The Pilgrim Boutique","hint":"越南比上海慢一小时。早到只能先寄存，花钱提前入住需酒店确认。木偶剧约 50 分钟，先订票再决定晚饭时间。","items":[["05:15","h","入境、取箱、去老城",[0,400,0],"从内排 T2 按 Grab 指示到 P1 或 P7 上车，去还剑湖老城约 45–65 分钟，常见 30–45 万盾一车。约 07:30 先寄存。"],["08:00","pho","李国师街牛肉粉",[180,0,0],"Phở 10 普通牛肉粉约 6–9 万盾一碗，油条另算。两人预留 18 万盾，特选牛肉会贵些。"],["09:00","cat","圣约瑟大教堂",[120,0,0],"看哥特式钟楼，沿教堂旁的小巷喝椰子咖啡。弥撒期间在外面看即可。"],["10:30","ng","栖旭桥和玉山祠",[200,0,100],"过栖旭桥看湖心小庙，成人每人 5 万盾。午餐在回酒店途中吃鸡肉粉。"],["14:00","h","入住、午睡",[0,0,0],"14:00 起办入住，补睡约两小时。16:30 出发去湖东北角。清晨保证入住需要提前预订前一晚。"],["17:20","pu","升龙水上木偶戏",[0,0,300],"目标 17:20 场，提前 20–30 分钟到。中档票每人 15 万盾，演出约 50 分钟，12 月 30 日场次和余票以出票为准。"],["18:45","fish","莳萝姜黄煎鱼",[500,0,0],"Chả Cá Thăng Long 的姜黄煎鱼约 18 万盾一人，配米线、花生和香草。两人含饮料留 50 万盾。"]],"pins":["h","pho","cat","ng","pu","fish"],"values":[1000,400,400],"dots":[[313,184,313,184,341,167,123],[335,260,335,260,363,243,81],[336,382,336,382,364,365,123],[557,242,557,242,585,225,81],[624,176,624,176,652,159,102],[156,70,156,70,184,53,81]],"ruler":[60,"100 m"],"map":"assets/map-HN-1.webp"},{"date":"12.31 周四","index":1,"title":"从文庙到还剑湖倒数","bed":"还剑湖 · The Pilgrim Boutique","hint":"还剑湖有倒数活动安排，具体围栏和烟花视线取决于现场。晚上走路回酒店，不安排跨城追烟花。","items":[["08:30","lit","文庙与国子监",[140,65,140],"早餐后打车，09:00 左右入园。日场通常 08:00–17:00，成人每人 7 万盾，看奎文阁与进士碑。"],["11:00","hoa","火炉监狱遗址",[0,55,100],"日场 08:00–17:00，午间照常开放，成人每人 5 万盾。留一小时看监狱旧址，部分展陈沉重，可跳过。"],["12:40","bun","炭烤肉米线",[240,40,0],"去 Đắc Kim 吃炭烤肉、春卷和米线。回酒店午休，16:30 再出门。"],["16:45","egg","老字号蛋咖啡",[110,0,0],"走到 Café Giảng，点一杯热蛋咖啡和一杯黑咖啡，分着尝。跨年人多时换附近小店。"],["18:00","lake","提早吃饭、沿湖散步",[420,0,0],"先在北岸吃越南菜，19:30 左右沿开放步行街去东岸。人多就留在北岸外围。"],["20:00","lake","湖畔演出和跨年",[100,0,0],"还剑湖东广场 20:00 有演出，湖畔步行区和东京义塾广场计划倒数。只选一处，零点后步行回酒店。预算含小吃，不含付费席位。"]],"pins":["lit","hoa","bun","egg","lake"],"values":[1010,160,240],"dots":[[105,306,105,306,133,289,60],[433,357,433,357,461,340,102],[480,136,480,136,350,119,102],[675,95,675,95,566,78,81],[597,147,597,147,625,130,81]],"ruler":[86,"300 m"],"map":"assets/map-HN-2.webp"},{"date":"01.01 周五","index":2,"title":"睡晚一点，去西湖与升龙皇城","bed":"还剑湖 · The Pilgrim Boutique","hint":"元旦若皇城临时调整开放，把皇城和 1 月 2 日的妇女博物馆互换。寺院午间可能关闭，外观也能看湖。","items":[["10:00","west","西湖、竹帛湖和镇国寺",[190,90,0],"叫车到青年路，沿两湖之间的堤岸散步。先吃粉和咖啡，有开放再进寺看红色佛塔。"],["12:15","west","竹帛湖午餐",[290,0,0],"在五社街一带点凉拌卷粉、炸河粉，两人分着吃。饭后坐车去皇城。"],["13:45","ci","升龙皇城",[0,55,0],"河内市公布 1 月 1 日免收皇城日间门票，常规 08:00–17:00。看端门、考古遗迹和地堡。若改到 1 月 2 日，双人另加 20 万盾。"],["16:00","h","老城咖啡和按摩",[130,60,500],"老城喝咖啡，参考 Pal Spa（23–25 Hàng Thiếc）30 分钟足部按摩每人 25 万盾。元旦营业和空位未确认。"],["18:45","mar","老城周末步行街",[380,0,0],"先吃晚餐，19:00 后沿行桃街往同春市场走，尝糯米饭和甜汤。周五通常有夜市，遇节日调整可改逛周边店铺。"]],"pins":["west","ci","h","mar"],"values":[990,205,500],"dots":[[275,70,275,70,303,53,81],[337,292,337,292,365,275,102],[484,382,484,382,512,365,123],[505,254,505,254,533,237,102]],"ruler":[86,"500 m"],"map":"assets/map-HN-3.webp"},{"date":"01.02 周六","index":3,"title":"法式街区散步，法棍当点心","bed":"夜航 · 1 月 3 日到上海","hint":"16:45 前回酒店拿箱。返程从内排国际航站楼出发，周末车多，最迟 17:00 动身。","items":[["08:30","h","早餐、退房寄存",[160,0,0],"先吃蟹肉番茄米线，行李留前台。沿还剑湖西岸一路走到南端。"],["09:45","wm","越南妇女博物馆",[0,0,80],"常规每天 08:00–17:00，成人每人 4 万盾。花 70–90 分钟看民族服饰、家庭习俗与女性口述史。"],["11:30","op","河内大剧院和法式街区",[350,0,0],"步行看大剧院外观，沿长钱街看老建筑，找家餐厅慢慢吃午饭。"],["13:45","mar","同春市场日间集市",[100,65,0],"叫车回老城北边。与昨晚的散摊不同，这里白天可逛布料、干货和咖啡豆，购物另计。"],["15:30","ban","法棍、最后一杯咖啡",[130,0,0],"买 Bánh Mì 25，当点心或路上吃。走回酒店取大箱，检查护照和返程机票。"],["17:00","air","出发去内排机场",[250,440,0],"留足 75 分钟车程，18:25 前到 T2 托运并吃晚饭。21:25 起飞，次日 01:15 落地浦东。"]],"pins":["h","wm","op","mar","ban"],"values":[990,505,80],"dots":[[299,209,299,209,327,192,123],[359,382,359,382,208,365,123],[481,364,481,364,509,347,123],[322,70,322,70,350,53,102],[303,115,303,115,331,98,81]],"ruler":[94,"500 m"],"map":"assets/map-HN-4.webp"}],"refs":[["携程单人往返","https://flights.ctrip.com/international/search/round-SHA-HAN?adult=1&cabin=y&depdate=2026-12-30_2027-01-02"],["携程双人往返","https://flights.ctrip.com/international/search/round-SHA-HAN?adult=2&cabin=y&depdate=2026-12-30_2027-01-02"],["现选酒店","https://hotels.ctrip.com/hotels/detail/?hotelId=106634524&checkIn=2026-12-30&checkOut=2027-01-02&adult=2&children=0&room=1"],["原选金丝","https://hotels.ctrip.com/hotels/detail/?hotelId=713288&checkIn=2026-12-30&checkOut=2027-01-02&adult=2&children=0&room=1"],["房价对照","https://www.booking.com/hotel/vn/the-pilgrim-boutique.zh-cn.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=CNY"],["湖畔倒数","https://news.tuoitre.vn/hanoi-plans-new-year-fireworks-at-four-locations-countdowns-at-hoan-kiem-lake-my-dinh-103261203204938699.htm"],["水上木偶","https://visithanoi.hanoi.gov.vn/entertainment/article/hanoi-thang-long-water-puppets"],["文庙","https://vanmieu.gov.vn/vi"],["火炉监狱","https://hoalo.vn/en/Home/Ve"],["升龙皇城","https://hoangthanhthanglong.vn/en/ticket-price/"],["妇女博物馆","https://visithanoi.hanoi.gov.vn/chi-tiet-diem-den/hanoi-womens-museum"],["领事提醒","https://cs.mfa.gov.cn/zggmcg/ljmdd/yz_645708/yn_648500/rjjl_648510/"],["越南电子签","https://evisa.gov.vn/"],["签证费用","https://vietnam.travel/faqs/"],["入境申报","https://prearrival.immigration.gov.vn/"],["填报说明","https://www.vietnamairlines.com/cn/zh/travel-information/travel-advice/for-flights-to-Vietnam"],["皇城元旦免票","https://thanglong.chinhphu.vn/ha-noi-tang-so-ngay-khong-thu-phi-tham-quan-di-tich-danh-lam-bao-tang-103261208125853352.htm"],["河内门票","https://hanoi.gov.vn/hoat-dong-cua-hdnd-thanh-pho-ha-noi/quy-dinh-phi-tham-quan-danh-lam-thang-canh-di-tich-lich-su-cong-trinh-van-hoa-tren-dia-ban-thanh-pho-ap-dung-tu-1-1-2024-42861763.htm"],["木偶票价","https://hanoigo.hanoi.gov.vn/en/event/nha-hat-mua-roi-thang-long-1-phuong-hoan-kiem"],["内排接车","https://www.grab.com/vn/blog/cap-nhat-diem-don-va-gia-cuoc-grabcar-tai-san-bay-noi-bai/"],["机场车费","https://www.vietnamtourism.com/en/noi-bai-airport-taxi-fares-grab-and-private-cars"],["老城足疗","https://hanoilechateauhotelandspa.com/hotel-services/foot-massage/"],["牛肉粉","https://hdvlocal.com/en/blogs/du-lich/pho-10-ly-quoc-su"],["煎鱼","https://www.vietnamtourism.com/en/cha-ca-thang-long-in-hanoi-the-turmeric-fish-restaurant"],["人民币汇率","https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=546877760"],["越盾汇率","https://vietnambiz.vn/ty-gia-vietcombank.html"]],"rooms":[["12.30 至 01.02","The Pilgrim Boutique","¥1,222","31 Hàng Mành，25㎡ 有窗大床，无早。到店付约 ¥1,221.93，担保约 ¥407 不计入开销。当地 12.28 23:59 前可免费取消。"]],"flights":[["12.30","VJ6011","浦东 T2","02:20","河内 T2","05:15","12.29 23:20 前到浦东。"],["01.02","VJ6010","河内 T2","21:25","浦东 T2","01.03 01:15","17:00 离开酒店，18:25 前到机场。"]],"plane":3574,"lug":198,"fx":"携程 · 越捷航空。一人无托运 ¥1,688，另一人往返各含 20 kg 托运 ¥1,886。两张往返票合计 ¥3,574，人均 ¥1,787。","hotel":1222,"entry":335,"play":"约 40 小时 · 2 个整天","tip":"12.30 早餐起至 1.2 17:00。首日扣午睡、元旦晚起，1.3 凌晨抵沪，记得预留打车费。","risk":"先办两份电子签，入境口岸填内排机场 HAN。预留至少 3–5 个工作日，补件会更久。未获批前尽量选可退产品。","other":"原选 Golden Silk 仅查到含早奢华套房，三晚 ¥3,305.28，不可取消，沿用其他开销全程约¥8,908。地图改用约 100 米外的 The Pilgrim Boutique，步行路线基本不变。","name":"hanoi","sums":[1043,332,319],"total":6825,"policy":"中国普通护照去越南本土自由行须预办签证，日签不能替代。两人各办单次电子签 US$25，获批后打印。抵越前 3 天内按入境口岸要求填报 PAI，保存二维码。","rate":"1 万越南盾 ≈ ¥2.61"},"SG":{"tag":"SG","cn":"胡志明市","en":"HO CHI MINH CITY","headline":"从老邮局走到西贡河烟花","what":"想穿短袖跨年、喝咖啡、逛夜市就选这里。白天避开最热的几小时，晚上把时间交给街头。","stay":"第一郡连住 3 晚","x":0.2613238141778622,"unit":"千盾","poi":{"air":["新山一机场",106.65,10.815,"Tan Son Nhat International Airport Terminal 2"],"h":["幸运星酒店",106.689259,10.770177,"Lucky Star Hotel 149/14A Le Thi Rieng District 1 Ho Chi Minh City"],"cat":["红教堂",106.69904,10.77973,"Notre Dame Cathedral of Saigon"],"post":["中央邮局",106.69999,10.77995,"Saigon Central Post Office"],"hall":["市政厅",106.70092,10.77659,"Ho Chi Minh City Hall"],"hue":["阮惠步行街",106.7035,10.7743,"Nguyen Hue Walking Street Ho Chi Minh City"],"river":["白藤码头",106.70729,10.77524,"Bach Dang Wharf Ho Chi Minh City"],"pal":["统一宫",106.69549,10.77704,"Independence Palace Ho Chi Minh City"],"war":["战争博物馆",106.69228,10.77936,"War Remnants Museum Ho Chi Minh City"],"pink":["粉红教堂",106.69064,10.78836,"Tan Dinh Church Ho Chi Minh City"],"flower":["胡氏纪花市",106.67727,10.76577,"Ho Thi Ky Flower Market Ho Chi Minh City"],"mar":["滨城市场",106.69804,10.77253,"Ben Thanh Market Ho Chi Minh City"],"caf":["咖啡公寓",106.70421,10.77413,"Cafe Apartments 42 Nguyen Hue Ho Chi Minh City"],"art":["美术馆",106.69927,10.76959,"Fine Arts Museum Ho Chi Minh City"],"pont":["芒桥",106.7037,10.76804,"Cau Mong Ho Chi Minh City"]},"days":[{"date":"12.30 周三","index":0,"title":"清晨的西贡和黄昏的花市","bed":"第一郡 · Lucky Star","hint":"04:55 落地是这条线最大的代价。若想一到就睡，向酒店加订 12.29 并告知次日清晨到，额外房费未计。","items":[["04:55","h","入境、进城、早餐",[180,220,0],"入境取箱后按 Grab 指引上车，去第一郡约 30–50 分钟。两人一车含机场费留 22 万盾，约 07:00 寄存后吃粉。"],["08:15","cat","红教堂看外观",[0,55,0],"乘车到圣母大教堂，早晨看红砖立面与街景。教堂有修缮围挡，按外观安排。"],["08:45","post","中央邮局和书街",[150,0,0],"穿过广场去看拱顶大厅、老地图，顺路逛阮文平书街。在树下点冰滴咖啡，给彼此寄明信片。"],["11:30","h","午饭、回酒店补觉",[270,65,0],"吃碎米饭配烤猪排，回酒店等房。14:00 起入住，尽量补睡两小时。若想清晨抵达就睡，需另订 12.29 并告知酒店。"],["17:00","flower","胡氏纪花市与小吃巷",[350,75,0],"打车到第十郡的花市，穿过鲜花摊找小吃街。烤米纸、烤串、甜汤等小吃常见每份 2.5–8 万盾，先问价再点。"],["20:00","h","早点收工",[0,80,0],"避开最拥挤的巷口叫车。回第一郡休息，把体力留给明晚倒数。"]],"pins":["h","cat","post","flower"],"values":[950,495,0],"dots":[[404,285,404,285,432,268,123],[615,75,615,75,506,58,81],[636,70,666,70,554,10,102],[144,382,144,382,172,365,123]],"ruler":[99,"500 m"],"map":"assets/map-SG-1.webp"},{"date":"12.31 周四","index":1,"title":"统一宫、历史展馆和阮惠街倒数","bed":"第一郡 · Lucky Star","hint":"零点烟花安排在西贡河隧道口等地。步行街内视线会被楼挡，想看烟花就提早靠近河端。服从封控，别临近零点逆行换位置。","items":[["08:30","pal","统一宫",[160,50,160],"常规 07:00–18:00。联票每人 8 万盾，含宫殿和专题展览。只看宫殿每人 4 万盾，两人可少花 8 万盾。"],["10:35","war","战争遗迹博物馆",[0,0,120],"自 2026 年 10 月起，普通成人票每人 6 万盾。每天 07:30–17:30，17:00 停止入场。步行约 10 分钟，留 60–90 分钟参观。"],["12:30","h","午餐后回房休息",[320,65,0],"在第三郡吃米纸卷、春卷和米粉，坐车回酒店。洗澡、午休，晚饭前再出门。"],["17:00","hall","提早晚餐，步行去市政厅",[500,0,0],"先在滨城市场附近吃越南菜，再沿黎利路走到市政厅看亮灯外景。封路后步行比打车方便。"],["19:30","hue","阮惠步行街跨年",[140,0,0],"官方倒数区在黎利路与孙德胜路之间。舞台和河岸选一处，元旦 00:00–00:15 有烟花。预算留给饮料，不含付费席位。"],["00:20","h","散场步行回酒店",[0,0,0],"两人事先约一个外围集合点。顺人流往滨城方向走，预计 30–50 分钟，拥堵时更久。"]],"pins":["pal","war","h","hall","hue"],"values":[1120,115,280],"dots":[[360,149,360,149,388,132,81],[253,70,253,70,281,53,123],[152,382,152,382,180,365,123],[542,164,542,164,570,147,81],[628,242,628,242,477,225,123]],"ruler":[92,"300 m"],"map":"assets/map-SG-2.webp"},{"date":"01.01 周五","index":2,"title":"粉红教堂，咖啡公寓和河边晚风","bed":"第一郡 · Lucky Star","hint":"跨年后适合睡到自然醒。下午想坐水上巴士，先查白藤码头当天的往返班次，有合适回程再买。","items":[["10:30","pink","新定教堂和市场",[280,85,0],"打车去看粉红外墙，遇礼拜只看外观。逛新定市场，早餐和午饭合成一顿，试越式煎饼。"],["13:30","caf","42号咖啡公寓",[230,85,10],"挑家有阳台的咖啡店俯看昨晚的倒数街区。上楼电梯两人预留 1 万盾，走楼梯可省。"],["15:45","river","白藤码头河边",[80,0,60],"白藤至平安码头单程约 15 分钟，普通票每人每程 1.5 万盾。元旦班次与余票待定，先核对回程，赶不上就沿江散步。"],["17:20","pont","芒桥看天际线",[0,55,0],"体力足就沿河步行，累了叫车。站在老桥人行区看运河两岸和高楼陆续亮灯。"],["18:45","h","回第一郡吃晚餐",[520,80,0],"叫车回酒店片区，吃一顿烤肉或海鲜，先确认菜单和分量，晚饭后整理行李。"]],"pins":["pink","caf","river","pont","h"],"values":[1110,305,70],"dots":[[275,70,275,70,303,53,102],[480,288,480,288,350,271,102],[526,271,526,271,554,254,102],[472,382,472,382,500,365,60],[254,349,254,349,282,332,123]],"ruler":[69,"500 m"],"map":"assets/map-SG-3.webp"},{"date":"01.02 周六","index":3,"title":"黄墙美术馆，滨城市场收尾","bed":"夜航 · 1 月 3 日到上海","hint":"新山一机场进场可能堵车。15:15 从酒店出发，预计 16:35 前到国际 T2，国内航站楼不适用。","items":[["08:30","h","早餐、寄存",[150,0,0],"先吃法棍和冰奶咖，办退房，确认行李领取凭证。最后一天只逛酒店附近。"],["09:30","art","胡志明市美术馆",[0,55,120],"美术馆公布每天 08:00–17:00，标准票每人 6 万盾。留约 90 分钟看老宅、彩窗和漆画。"],["11:30","mar","滨城市场午饭",[260,0,0],"步行约 8 分钟，找明码标价的摊位吃米粉、春卷和水果。干果咖啡先比价，购物另计。"],["13:30","h","咖啡店歇脚、取箱",[150,45,0],"回酒店一带喝最后一杯咖啡，15 点前取好行李。提前看路况，拥堵就早走。"],["15:15","air","去新山一机场",[280,250,0],"到国际 T2 托运、吃晚饭。19:35 直飞上海，1 月 3 日 00:30 落地，提前考虑夜间回家交通。"]],"pins":["h","art","mar"],"values":[840,350,120],"dots":[[105,277,105,277,133,260,123],[675,311,675,311,566,294,81],[605,141,605,141,633,124,102]],"ruler":[104,"200 m"],"map":"assets/map-SG-4.webp"}],"refs":[["携程单人往返","https://flights.ctrip.com/international/search/round-SHA-SGN?adult=1&cabin=y&depdate=2026-12-30_2027-01-02"],["携程双人往返","https://flights.ctrip.com/international/search/round-SHA-SGN?adult=2&cabin=y&depdate=2026-12-30_2027-01-02"],["现选酒店","https://hotels.ctrip.com/hotels/detail/?hotelId=55233127&checkIn=2026-12-30&checkOut=2027-01-02&adult=2&children=0&room=1"],["会员价对照","https://www.booking.com/hotel/vn/you-and-me.zh-cn.html?checkin=2026-12-30&checkout=2027-01-02&group_adults=2&group_children=0&no_rooms=1&selected_currency=CNY"],["原选 Chotel","https://hotels.ctrip.com/hotels/detail/?hotelId=39281532&checkIn=2026-12-30&checkOut=2027-01-02&adult=2&children=0&room=1"],["倒数和烟花","https://tphcm.chinhphu.vn/to-chuc-chuoi-hoat-dong-don-chao-tet-duong-lich-nam-2027-101261204151550234.htm"],["统一宫","https://dinhdoclap.gov.vn/en/visiting-hours/"],["战争博物馆","https://ticket.baotangchungtichchientranh.vn/terms-and-conditions.html"],["水上巴士","https://saigonwaterbus.com/dat-ve-truc-tuyen?web=internal-channel"],["美术馆","https://abinsaigon.com/en/daytime/guides/ho-chi-minh-city-fine-arts-museum-guide/"],["领事提醒","https://cs.mfa.gov.cn/zggmcg/ljmdd/yz_645708/yn_648500/rjjl_648510/"],["越南电子签","https://evisa.gov.vn/"],["签证费用","https://vietnam.travel/faqs/"],["入境申报","https://prearrival.immigration.gov.vn/"],["填报说明","https://www.vietnamairlines.com/cn/zh/travel-information/travel-advice/for-flights-to-Vietnam"],["美术馆官网","https://www.baotangmythuattphcm.com.vn/"],["水上巴士票价","https://saigonwaterbus.com/"],["Grab 费率","https://www.grab.com/vn/blog/bang-thong-tin-cac-dich-vu-tren-ung-dung-grab/"],["餐饮参考","https://saigonadventure.com/ho-chi-minh-city-street-food-prices"],["人民币汇率","https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=546877760"],["越盾汇率","https://vietnambiz.vn/ty-gia-vietcombank.html"]],"rooms":[["12.30 至 01.02","Lucky Star · Lê Thị Riêng","¥2,223","149/14A Lê Thị Riêng，15㎡ 高级大床，无早。携程到店付约 ¥2,222.61，等额担保。当地 12.28 23:59 前可免费取消。"]],"flights":[["12.30","VJ5011","浦东 T2","01:30","新山一 T2","04:55","12.29 22:30 前到浦东。"],["01.02","VJ5010","新山一 T2","19:35","浦东 T2","01.03 00:30","15:15 从酒店出发，16:35 前到机场。"]],"plane":4718,"lug":322,"fx":"携程 · 越捷航空。一人无托运 ¥2,198，另一人往返各含 20 kg 托运 ¥2,520。两张往返票合计 ¥4,718，人均 ¥2,359。","hotel":2223,"entry":335,"play":"约 38 小时 · 2 个整天","tip":"12.30 早餐起至 1.2 15:15，扣首日下午补觉和元旦晚起。1.3 凌晨抵沪。","risk":"先办两份电子签，入境选新山一机场 SGN。预留至少 3–5 个工作日，补件会更久。两人都获批再锁不可退的行程。","other":"原选 Chotel 在携程不接受预订，Agoda 同期无房。改住第一郡 Lucky Star。Booking 同房型 Genius 价约 ¥1,444，需符合会员条件，按此价两人全程约 ¥8,002。","name":"saigon","sums":[1051,331,123],"total":8781,"policy":"中国普通护照去越南本土自由行须预办签证，日签不能替代。两人各办单次电子签 US$25，获批后打印。抵越前 3 天内按入境口岸要求填报 PAI，保存二维码。","rate":"1 万越南盾 ≈ ¥2.61"},"MO":{"tag":"MO","cn":"澳门","en":"MACAO","headline":"住在氹仔，步行去听跨年演唱会","what":"最适合想睡好、又想参与倒数的两个人。虹桥出发、浦东回，跨年不跨海，元旦再进老城。","stay":"氹仔君怡酒店连住 3 晚","x":0.8304958059961798,"unit":"MOP","poi":{"air":["澳门机场",113.572,22.154,"Macau International Airport"],"h":["君怡酒店",113.55195,22.15721,"Grandview Hotel Macau Taipa"],"cun":["官也街",113.55704,22.15351,"Rua do Cunha Taipa Macau"],"ta":["龙环葡韵",113.55974,22.15394,"Taipa Houses Museum Macau"],"sen":["议事亭前地",113.53935,22.1935,"Senado Square Macau"],"dom":["玫瑰堂",113.54036,22.19484,"St Dominic Church Macau"],"ru":["大三巴",113.54086,22.19746,"Ruins of Saint Paul's Macau"],"fort":["大炮台",113.54224,22.19707,"Monte Fort Macau"],"tap":["塔石广场",113.5471,22.19894,"Tap Seac Square Macau"],"lord":["安德鲁饼店",113.55133,22.1182,"Lord Stow's Bakery Coloane Macau"],"chap":["圣方济各堂",113.5515,22.116,"Chapel of St Francis Xavier Coloane Macau"],"ven":["威尼斯人",113.56016,22.14672,"Venetian Macao Grand Canal Shoppes"],"lon":["伦敦人",113.56534,22.14588,"Londoner Macao"],"par":["巴黎人",113.56148,22.14397,"Parisian Macao Eiffel Tower"]},"days":[{"date":"12.31 周四","index":1,"title":"氹仔旧城，龙环葡韵听现场","bed":"氹仔 · 君怡酒店","hint":"晚会免费，按现场人流控制入场。轻装前往，不带瓶装饮品、自拍杆和大件物品，现场不设寄存。","items":[["11:40","h","入境、打车去酒店",[0,80,0],"机场出租车首 1.6 公里 21 元，机场站加 8 元，一件后厢行李加 3 元，此后按里程和等候计。80 元为两人预算，约 13:00 到酒店寄存。"],["13:10","cun","官也街午饭",[195,0,0],"步行约 15–20 分钟。195 元按两人分食猪扒包、粥和甜品预留，点海鲜先问时价。主街太挤就找平行小巷。"],["14:40","ta","龙环葡韵看葡式住宅",[0,0,0],"湖边看葡式住宅。汇艺廊通常 10:00–19:00 免费开放，有中葡艺术年展。若遇晚会搭台封路，改逛嘉模教堂周边。"],["15:45","h","正式入住、休息",[0,0,0],"回酒店睡个午觉。晚上只带证件、手机和小包，两人先约好散场集合点。"],["18:00","cun","氹仔葡国菜晚餐",[500,0,0],"按两人中档三道菜、不含酒水预留 500 元。提前订葡国菜，确认有无跨年限定套餐和服务费。20:00 左右步行去会场。"],["20:30","ta","龙环葡韵除夕倒数晚会",[60,0,0],"免费入场。文化摊位 20:30–23:30，晚会 21:00–次日 00:15，李蕙敏压轴。60 元留给小吃。散场后步行回酒店。"]],"pins":["h","cun","ta"],"values":[755,80,0],"dots":[[124,90,124,90,152,73,102],[472,362,472,362,500,345,81],[656,331,656,331,605,267,102]],"ruler":[66,"100 m"],"map":"assets/map-MO-1.webp"},{"date":"01.01 周五","index":2,"title":"世界遗产街巷和塔石圣诞市集","bed":"氹仔 · 君怡酒店","hint":"从新马路一路步行到塔石。路面多石板和台阶，带双好走的鞋。元旦市集安排至 23:00，不必逛到打烊。","items":[["10:00","sen","议事亭前地",[135,90,0],"睡醒打车到新马路附近，吃云吞面和奶茶。沿波浪纹石板路看两侧南欧风格建筑。"],["11:45","dom","玫瑰堂与板樟堂街",[0,0,0],"沿板樟堂街看玫瑰堂外观，遇维修或宗教活动不入内。沿卖草地街转入大三巴街。"],["12:30","ru","大三巴牌坊",[180,0,0],"在台阶下拍正面，再从侧街看石刻。午餐试葡式焗饭或牛杂，别在牌坊口久等。"],["14:00","fort","大炮台和澳门博物馆",[0,0,30],"炮台看老城。澳门博物馆元旦按公休日正常开放，10:00–18:00，17:30 停止入场。成人每人 15 元，可看武则天与神都洛阳展。"],["16:30","tap","塔石广场圣诞市集",[115,0,0],"元旦 14:00–23:00，免费游乐设施 15:00–22:00，排队或网上取筹。115 元留给两人小吃，市集至 1 月 2 日。"],["18:30","tap","望德堂区吃晚餐",[260,95,0],"在附近吃一顿澳门家常菜。饭后走出活动区再叫出租车回氹仔，车费已预留。"]],"pins":["sen","dom","ru","fort","tap"],"values":[690,185,30],"dots":[[184,382,184,382,212,365,123],[238,305,238,305,266,288,81],[264,155,264,155,155,138,81],[338,177,338,177,366,160,81],[596,70,596,70,466,53,102]],"ruler":[103,"200 m"],"map":"assets/map-MO-2.webp"},{"date":"01.02 周六","index":3,"title":"路环小渔村与路氹夜景","bed":"氹仔 · 君怡酒店","hint":"下午酒店群之间步行距离比地图看上去长，优先用室内连廊。铁塔只看外景，登塔和贡多拉均未计。","items":[["09:00","lord","路环安德鲁总店",[110,85,0],"氹仔打车去路环。安德鲁原店每日 07:00–21:00，附近咖啡店周六 08:00 开门。两份葡挞和咖啡预留 110 元。"],["10:30","chap","圣方济各圣堂与海边",[245,0,0],"看黄色教堂、拱廊和小广场，逛渔村小巷，再找家小馆吃午饭。遇礼拜不进堂。"],["13:15","ven","威尼斯人大运河",[100,75,0],"打车预算 75 元。也可乘 26A 往筷子基北湾方向，连贯公路／威尼斯人下，普通车费两人 12 元。步行看天幕，不坐贡多拉。"],["15:45","lon","伦敦人外景",[0,0,0],"通过连廊去看英式建筑、钟楼和红色电话亭。傍晚折往巴黎人方向，路上留拍照时间。"],["18:15","par","巴黎人铁塔灯光",[300,65,0],"对面步行区看灯光秀，常规 18:15 至午夜每 15 分钟一场。铁塔公告封闭至 1 月 1 日，当晚如有调整看外景即可。晚餐后打车回酒店。"]],"pins":["lord","chap","ven","lon","par"],"values":[755,225,0],"dots":[[324,360,324,360,352,343,123],[326,382,347,403,375,386,123],[407,70,407,70,277,53,102],[456,79,456,79,484,62,81],[420,98,420,118,311,101,81]],"ruler":[91,"1 km"],"map":"assets/map-MO-3.webp"},{"date":"01.03 周日","index":4,"title":"不赶景点，午后回到浦东","bed":"当天下午到上海","hint":"出发是虹桥，回到浦东。若自己开车去虹桥，需额外安排跨机场取车，建议两程都用公共交通或打车。","items":[["07:15","h","早餐、退房",[95,0,0],"在酒店附近吃一顿茶餐厅早餐，检查港澳通行证、航班信息和托运额。"],["08:10","air","乘出租车去澳门机场",[115,80,0],"08:50 前到机场。80 元为出租车预算，回程无机场站上客附加费。备简餐，11:50 直飞，14:20 抵浦东 T2。"]],"pins":["h","air"],"values":[210,80,0],"dots":[[105,177,105,177,133,160,102],[675,275,675,275,545,258,102]],"ruler":[83,"300 m"],"map":"assets/map-MO-4.webp"}],"refs":[["携程去程","https://flights.ctrip.com/international/search/oneway-SHA-MFM?adult=2&cabin=y&depdate=2026-12-31"],["携程回程","https://flights.ctrip.com/international/search/oneway-MFM-SHA?adult=1&cabin=y&depdate=2027-01-03"],["春秋往返","https://flights.ctrip.com/international/search/round-SHA-MFM?adult=1&cabin=y&depdate=2026-12-31_2027-01-03"],["君怡三晚","https://hotels.ctrip.com/hotels/detail/?hotelId=455509&checkIn=2026-12-31&checkOut=2027-01-03&adult=2&children=0&room=1"],["澳门跨年晚会","https://www.gov.mo/zh-hans/news/958281/"],["塔石市集","https://www.gov.mo/zh-hans/news/958479/"],["澳门博物馆","https://www.museums.gov.mo/chis/museums.html"],["通行证及签注","https://www.gov.mo/zh-hans/services/ps-1474/faqs/"],["跨年展览及开放","https://www.gov.mo/zh-hans/news/959112/"],["铁塔灯光时间","https://www.parisianmacao.com/amenities/eiffel-tower.html"],["的士收费","https://www.gov.mo/zh-hans/news/739887/"],["巴士收费","https://www.dsat.gov.mo/DSAT/subpage.aspx?a_id=1612338099"],["安德鲁分店","https://lordstow.com/zh-hant/macau-outlets/"],["餐饮价格参考","https://www.numbeo.com/cost-of-living/in/Macao"],["人民币汇率","https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do?COLLCC=546877760"]],"rooms":[["12.31 至 01.03","君怡酒店 · Grandview Hotel","¥3,754","29㎡ 至尊大床房，无早。三晚含税价 ¥1,436.13、¥1,275.71、¥1,042.28，合计 ¥3,754.12，不可取消。"]],"flights":[["12.31","NX111","虹桥 T1","09:15","澳门","11:40","06:15 前到虹桥 T1，别走错航站楼。"],["01.03","9C8876","澳门","11:50","浦东 T2","14:20","08:10 离开酒店，08:50 前到机场。"]],"plane":5525,"lug":103,"fx":"携程 · 两个单程。澳门航空去程每人 ¥1,735，各含 1 件 32 kg。春秋回程无托运 ¥976，含 20 kg 为 ¥1,079。合计 ¥5,525，人均 ¥2,762.5。","hotel":3754,"entry":0,"play":"约 31 小时 · 2 个整天","tip":"12.31 13:00 至 1.2 晚，扣跨年前午休和元旦晚起。1.3 只留早餐、去机场和返家。","risk":"两人分别检查往来港澳通行证有效期、赴澳门签注有效期和剩余次数。预算按两人已经持有有效证件计算。 想听周笔畅、卫兰可改去西湾湖广场，约 22:00 开始。提前过海，结束后留出回氹仔的时间。","other":"省钱选春秋往返。12.31 改乘 9C8875，08:05 浦东 T2 飞，10:50 抵澳，05:05 前到机场。回程不变。¥2,140 ＋ ¥2,350（含 20 kg），两人 ¥4,490，省 ¥1,035。两张票需分开核价。","name":"macau","sums":[2001,473,25],"total":11778,"policy":"内地居民以旅游为目的从上海往返澳门，按往来港澳通行证及有效赴澳签注安排行程。核对签注可用次数，并留意获准逗留期限。","rate":"MOP1 ≈ ¥0.8305"}}, app=document.getElementById('app'), paper=document.getElementById('paper'), fmt=n=>Math.round(n).toLocaleString('en-US'),Y=n=>'¥'+fmt(n), sum=ns=>ns.reduce((a,b)=>a+b,0);
-let selected='PG',ix=0;
+let selected=null,ix=-1;
 const edits={};
 function money(c,v){return c.unit==='千盾'?fmt(v)+' 千盾':c.unit+' '+fmt(v)}
 function local(c,ns){return ns.map((v,i)=>v?['餐饮','交通','活动'][i]+' '+money(c,v):'').filter(Boolean).join('　')||'无额外支出'}
@@ -130,7 +348,7 @@ function ext(u,t){return '<a href="'+u+'" target="_blank" rel="noopener">'+t+'</
 function map(c,d){
  let coords=d.dots.map(v=>v[0]+','+v[1]).join(' '),[len,lab]=d.ruler;
  return '<figure><svg class="figure" viewBox="0 0 780 452" role="img" aria-label="'+c.cn+' '+d.date+' 景点分布"><image href="'+d.map+'" x="0" y="0" width="780" height="452"/><polyline fill="none" points="'+coords+'" stroke="#fff" stroke-width="7" stroke-opacity=".9"/><polyline points="'+coords+'" fill="none" stroke="#cc5429" stroke-width="4.3" stroke-dasharray="9 6"/>'+
- d.dots.map(([a,b,x,y,l,t,w],i)=>{let p=d.pins[i];return '<a href="'+go(c,p)+'" target="_blank" rel="noopener" aria-label="'+c.poi[p][0]+'"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0c514f"><meta property="og:type" content="website"><meta property="og:title" content="上海出发 · 五城跨年旅行手册"><meta property="og:description" content="亚庇、槟城、河内、胡志明市、澳门，四天三晚的双人预算和分日地图。"><meta name="description" content="从上海直飞，在亚庇、槟城、河内、胡志明市和澳门之间比较四天三晚的跨年行程。"><link rel="icon" type="image/svg+xml" href="assets/icon.svg"><title>'+c.poi[p][0]+'</title>'+(a===x&&b===y?'':'<path d="M'+a+' '+b+' L'+x+' '+y+'" stroke="#163b3f" stroke-width="2"/><circle cx="'+a+'" cy="'+b+'" r="5" fill="#163b3f"/>')+'<rect x="'+l+'" y="'+t+'" width="'+w+'" height="33" fill="#ffffff" rx="8" fill-opacity=".95"/><text x="'+(l+w/2)+'" y="'+(t+24)+'" font-size="20" font-weight="650" text-anchor="middle" fill="#183b3f">'+c.poi[p][0]+'</text><circle cx="'+x+'" cy="'+y+'" r="19" stroke="white" stroke-width="3" fill="#105f5c"/><text x="'+x+'" y="'+(y+7)+'" text-anchor="middle" font-size="21" font-weight="700" fill="white">'+(i+1)+'</text></a>'}).join('')+
+ d.dots.map(([a,b,x,y,l,t,w],i)=>{let p=d.pins[i];return '<a href="'+go(c,p)+'" target="_blank" rel="noopener" aria-label="'+c.poi[p][0]+'"><title>'+c.poi[p][0]+'</title>'+(a===x&&b===y?'':'<path d="M'+a+' '+b+' L'+x+' '+y+'" stroke="#163b3f" stroke-width="2"/><circle cx="'+a+'" cy="'+b+'" r="5" fill="#163b3f"/>')+'<rect x="'+l+'" y="'+t+'" width="'+w+'" height="33" fill="#ffffff" rx="8" fill-opacity=".95"/><text x="'+(l+w/2)+'" y="'+(t+24)+'" font-size="20" font-weight="650" text-anchor="middle" fill="#183b3f">'+c.poi[p][0]+'</text><circle cx="'+x+'" cy="'+y+'" r="19" stroke="white" stroke-width="3" fill="#105f5c"/><text x="'+x+'" y="'+(y+7)+'" text-anchor="middle" font-size="21" font-weight="700" fill="white">'+(i+1)+'</text></a>'}).join('')+
  '<g transform="translate(745,12)" fill="#164950"><text x="0" y="17" text-anchor="middle" font-size="16" font-weight="700">N</text><path d="M0 22 L-9 49 L0 43 L9 49 Z"/></g><g transform="translate(20,430)"><rect x="-8" y="-27" width="'+(len+16)+'" height="40" rx="6" fill="#fff" opacity=".87"/><path d="M0 -6 V3 H'+len+' V-6" stroke="#103d43" stroke-width="3" fill="none"/><text x="'+(len/2)+'" y="-8" text-anchor="middle" font-size="15" font-weight="650" fill="#103d43">'+lab+'</text></g></svg><figcaption class="caption"><span>主要停靠点示意 · 虚线按首次到访顺序连接</span><span>'+ext('https://openfreemap.org/','OpenFreeMap')+' · '+ext('https://openmaptiles.org/','OpenMapTiles')+' · '+ext('https://www.openstreetmap.org/copyright','© OpenStreetMap contributors')+'</span></figcaption></figure>'
 }
 function itinerary(c,d){return d.items.map(([t,p,n,v,desc])=>'<div class="pin"><time>'+t+'</time><span class="num">'+(d.pins.indexOf(p)+1||'✈')+'</span><div><div class="row">'+ext(go(c,p),n+'')+'<small>'+local(c,v)+'</small></div><p>'+desc+'</p></div></div>').join('')}
@@ -146,23 +364,12 @@ let fields=['机票含托运','三晚住宿','餐饮','当地交通','门票与�
 return '<section class="box money"><div class="row"><h3>两人预算 · 人民币</h3><span class="soft">'+c.rate+'</span></div><div class="matrix">'+arr.map((v,i)=>'<div><small>'+fields[i]+'</small><b id="val'+i+'">'+Y(v)+'</b></div>').join('')+'</div><p class="soft">每程至少一人含 20 kg 托运。房价含已列税费，可退押金及担保不计入开销。未含上海往返机场、购物、保险、提前入住及未公布的节日附加费。</p>'+
 (print?'':'<div class="notice" id="estimate">两人合计 '+Y(sum(arr))+'　人均 '+Y(sum(arr)/2)+'</div><details class="headbreak"><summary>按自己查到的价格重算</summary><p class="soft">填两人合计的人民币金额。修改仅在本页生效，日程和 PDF 保留原估算。</p><div class="edit">'+arr.map((v,i)=>'<label>'+fields[i]+'　<input type="number" min="0" step="1" value="'+v+'" oninput="revise('+i+',this.value)" /></label>').join('')+'<button onclick="resetEdits()">恢复原价</button></div></details>')+'</section>'
 }
-function revise(i,val){
-let c=C[selected],q=amounts(c,false).slice();q[i]=val===''?base(c)[i]:Math.max(0,Number(val)||0);edits[selected]=q;
-document.querySelector('#app #val'+i).textContent=Y(q[i]);document.getElementById('pairRoom').textContent=Y(q[1]);document.getElementById('pairAir').textContent=Y(q[0]);document.getElementById('estimate').textContent='两人合计 '+Y(sum(q))+'　人均 '+Y(sum(q)/2);document.querySelector('#app #mean').textContent='人均约 '+Y(sum(q)/2);document.querySelector('#app #total').textContent=Y(sum(q));document.querySelector('.tabs .active strong').textContent=Y(sum(q));document.querySelector('.tabs .active .airtotal').textContent=Y(q[0]);document.querySelector('.tabs .active .hotelamt').textContent=Y(q[1])
-}
-function resetEdits(){delete edits[selected];let a=window.scrollY;show();document.querySelector('.money details').open=true;window.scrollTo(0,a)}
 function ref(c){
 let ss=c.unit==='千盾'?'US$1 ≈ ¥6.706':c.rate
 return '<div class="divider"><h3>入境与预订</h3><p class="rule" style="border:0;padding:0">'+c.policy+'</p><div class="refs">'+c.refs.map(([t,u])=>ext(u,t+'')).join('')+'</div><p class="soft">2026.12.20 查阅 · '+ss+'。机票、酒店按 12 月 20 日携程填写页合计。分单价格及余量会变，未锁座、锁房。餐饮、用车和部分门票为预留金额，按分项四舍五入。节日活动和时刻以主办方、承运人最终通知为准。</p></div>'
 }
 function costs(c,d){return '<div class="prices">'+d.values.map((v,i)=>'<div>'+['吃喝','交通','活动'][i]+'<b>'+money(c,v)+'</b></div>').join('')+'</div>'}
 function dayTotal(c,d){return Y(sum(d.values)*c.x)}
-function drawDay(){
- for(let r of C[selected].days){let img=new Image();img.src=r.map}
-
-let c=C[selected],d=c.days[ix];document.getElementById('switch').innerHTML=c.days.map((r,i)=>'<button class="'+(ix===i?'active':'')+'" aria-pressed="'+(ix===i)+'" onclick="changeDay('+i+')"><b>'+r.date+'　'+dayTotal(c,r)+'</b><span>'+r.title+'</span></button>').join('')
-document.getElementById('trip').innerHTML='<aside class="side box">'+map(c,d)+'<div class="row headbreak"><h3>当天两人约 '+dayTotal(c,d)+'</h3><small>不含机酒和签证</small></div>'+costs(c,d)+'<div class="notice">'+d.hint+'</div><b>今晚　'+d.bed+'</b></aside><section class="box"><div class="kicker">DAY 0'+(ix+1)+'　/　'+d.date+'</div><h2 style="margin:6px 0">'+d.title+'</h2><small>点项目名打开 Google 地图。金额为两人合计，重复到访沿用原编号。</small>'+itinerary(c,d)+'</section>'
-}
 function printCity(k){
 let c=C[k||selected];
 const sheet=(i,v)=>'<section class="sheet"><div class="content"><div class="topbar"><span class="mast">SHANGHAI　/　'+c.en+'</span><span>2026.12 — 2027.01　 ·　'+(i?'DAY 0'+i:'行前总览')+'</span></div>'+v+'</div><footer><span>上海出发　/　'+c.cn+'　 ·　两人同行　 ·　2026.12.20 查阅</span><span>0'+(i+1)+'　/　05</span></footer></section>'
@@ -176,55 +383,173 @@ let cont=s.querySelector('.content'),foot=s.querySelector('footer')
 function gap(){return Math.round(foot.getBoundingClientRect().top-cont.getBoundingClientRect().bottom)}
 if(gap()<14)s.classList.add('compact');a.push(gap())}return a
 }
-const linkIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 12a5 5 0 0 1 5-5h4a5 5 0 0 1 0 10h-2M16 12a5 5 0 0 1-5 5H7A5 5 0 0 1 7 7h2" transform="rotate(-40,12,12)"/></svg>';
 const badge='<svg aria-hidden="true" viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="#0a504d"/><circle cx="23" cy="12" r="6" fill="#ffc274"/><path d="M4 21 Q9 18 14 21 T24 21 T34 21 M5 26 Q10 23 15 26 T25 26 T33 26" stroke="#b4e1d7" fill="none" stroke-width="2"/></svg>';
-const pattern='<div class="pattern" aria-hidden="true"><svg viewBox="0 0 440 300" fill="none" stroke="#78bbb0" stroke-width="1.35">'+Array.from({length:20},(_,i)=>'<path d="M-40 '+(100+i*10)+' Q52 '+(135+i*10)+' 115 '+(63+i*11)+' T269 '+(34+i*11)+' T509 '+(18+i*10)+'"/>').join('')+'</svg></div>';
 const getPdf=c=>'output/pdf/'+c.name+'-new-year.pdf';
-function flyTo(id){document.getElementById(id).scrollIntoView({block:'start'})}
-function changeDay(i){ix=i;drawDay();save(true)}
-function save(day=false){try{history.replaceState(null,'','#'+selected+(day?'-'+(ix+1):''))}catch(e){}}
-function choose(k){selected=k;ix=0;show();save()}
-function show(){
-let c=C[selected],tmp=amounts(c,false);
-app.innerHTML='<header class="topbar"><span class="mast">'+badge+'上海出发 · 2026 / 27</span><button class="act pri" onclick="shareView(false)">'+linkIcon+'分享网页</button></header>'+
-'<div class="title"><div><h1>跨年，五座城市选一座</h1><p>四天三晚 · 双人全程预算含机票。12 月 20 日已核对机票与住宿。点击城市查看每天的地图和花费。</p></div><div class="yr">12 月 30 日至 1 月 3 日</div></div>'+
-'<nav class="tabs" aria-label="切换目的地">'+Object.values(C).map(r=>'<button class="'+(r===c?'active':'')+'" aria-pressed="'+(r===c)+'" onclick="choose(\x27'+r.tag+'\x27)"><b>'+r.cn+'</b><span>'+r.days[0].date.slice(0,5)+' – '+r.days[3].date.slice(0,5)+'</span><strong>'+Y(sum(amounts(r,false)))+'</strong><em> / 两人</em><span class="airline">机票 <b class="airtotal">'+Y(amounts(r,false)[0])+'</b></span><span class="airline">住宿 <b class="airtotal hotelamt">'+Y(amounts(r,false)[1])+'</b></span></button>').join('')+'</nav>'+
-hero(c).replace('class="hero">','class="hero">'+pattern)+
-'<div class="summarybar"><div>双人机票含托运　<b id="pairAir">'+Y(tmp[0])+'</b></div><div>三晚住宿　<b id="pairRoom">'+Y(tmp[1])+'</b></div><div>游玩时间　<b>'+c.play+'</b></div></div>'+
-'<div class="control"><div class="quick"><button onclick="flyTo(\x27daily\x27)">每日地图</button><button onclick="flyTo(\x27flights\x27)">航班住宿</button><button onclick="flyTo(\x27cost\x27)">预算明细</button></div><div class="actions"><a class="act" target="_blank" rel="noopener" href="'+getPdf(c)+'">'+c.cn+'行程 PDF</a><button class="act" onclick="shareView(false,true)">分享'+c.cn+'方案</button></div></div>'+
-'<div class="row daily" id="daily"><div><h2>'+c.cn+' · 每天怎么玩</h2></div><button class="act" onclick="shareView(true)">'+linkIcon+'分享当天</button></div><div class="sub">'+(c.unit==='千盾'?'越南时间慢 1 小时 · 100 千盾 = 10 万盾':'与上海无时差')+'　·　'+c.rate+'　·　每日开销不含机酒和签证</div><nav id="switch" class="days" aria-label="选择出游日期"></nav><div id="trip" class="trip"></div>'+
-'<div class="wide flighthead" id="flights"><h2>航班和住宿</h2><button class="act" onclick="flyTo(\x27app\x27)">更换城市</button></div>'+fbox(c)+'<div id="cost"></div>'+calc(c)+
-'<div class="notice"><b>备选安排</b>'+c.other+'</div>'+ref(c)+
-'<div class="foot"><div class="actions"><a class="act" href="'+getPdf(c)+'" download>下载'+c.cn+'行程 PDF</a><a class="act" download href="five-city-new-year.kml">下载五城地图 KML</a><button class="act" onclick="window.print()">打印本城行程</button></div><button class="act" onclick="flyTo(\x27app\x27)">回到城市选择</button></div><p class="soft headbreak">地图标记用于辨认方位，实际走法请参考导航。所有费用为两人估算，机票和住宿以预订时的实际报价为准。</p>'
-drawDay()
+
+const pathIcon=(path,cls='')=>'<svg aria-hidden="true" class="ico '+cls+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+path+'"/></svg>';
+const arrow=pathIcon('m9 6 6 6-6 6','arrow');
+const shareIcon=pathIcon('M12 15V2m-5 5 5-5 5 5M6 10H4v11h16V10h-2');
+const ticket=pathIcon('M2 10v-5h20v5a2 2 0 0 0 0 4v5H2v-5a2 2 0 0 0 0-4M15 5v2m0 4v2m0 4v2');
+const wallet=pathIcon('M19 8V5H5a2 2 0 0 0 0 4h16v11H5a2 2 0 0 1-2-2V7m18 6h-5v3h5');
+const book=pathIcon('M5 3h14v18H5zM8 3v18m3-13h5m-5 4h3');
+const pinIcon=pathIcon('m2 6 6-3 8 3 6-3v15l-6 3-8-3-6 3zM8 3v15m8-12v15');
+const saveIcon=pathIcon('M12 2v13l-5-5m5 5 5-5M4 16v5h16v-5');
+const title='上海出发 · 五城跨年旅行手册';
+const tips={
+ HN:['老城咖啡 · 还剑湖倒数','需电子签'],
+ PG:['街头小吃 · 海滨烟花','免签'],
+ SG:['花市小吃 · 西贡河烟花','需电子签'],
+ KK:['马努干岛住一晚','免签'],
+ MO:['葡式老城 · 氹仔演唱会','需签注']
+};
+// Small destination vignettes for the comparison list.
+const art={
+ HN:['#c8e6db','#f9ad53', '<path fill="#8bbf9e" d="M0 36q8-14 19-5t18 1 27-3v25H0z"/><path fill="#42867b" d="M0 45h64v19H0z"/><path fill="#ffedc6" d="M16 46V33h4V23h6V14h12v9h6v10h4v13z"/><path fill="#195651" d="m22 16 10-6 10 6zM15 25l8-6h18l8 6zM11 35l9-6h24l9 6zM20 46v-5a3 3 0 0 1 6 0v5zm9 0v-5a3 3 0 0 1 6 0v5zm9 0v-5a3 3 0 0 1 6 0v5z"/><path stroke="#b6e5cf" stroke-width="2" d="M9 50h22m10 2h15M21 56h17"/>'],
+ PG:['#ffdfbb','#ffac59','<path fill="#40786b" d="M0 34 16 20 34 36 55 21 64 29v35H0z"/>'+['#ef956f','#ffe4a2','#97ccc3'].map((f,i)=>'<g transform="translate('+(i*22-1)+' '+[27,19,25][i]+')"><path fill="'+f+'" d="M0 0h22v42H0z"/><path fill="#fff6d6" d="M0 0h3q8-8 16 0h3v4H0zM0 19h22v3H0z"/><path fill="#2c5c5b" d="M4 7h5v9H4zm9 0h5v9h-5zm-9 34V30a7 7 0 0 1 14 0v11z"/></g>').join('')+'<path fill="#c47851" d="M0 59h64v5H0z"/>'],
+ SG:['#d3e6f4','#ffbd82','<path fill="#83b5bf" d="M0 42h7V29h6v16h7V19h4v21h7V14h9v25h4V23h8v12h12v29H0z"/><path fill="#547e8d" d="M0 47h64v17H0z"/><path fill="#285566" d="M15 47V24l8-5v28zm14 0V20l9-15 2 16h7l-6 3v23zm17 0V33h10v14z"/><path d="M9 53h17m9-2h18m-30 7h18M19 27v12m29-3h6M33 28v11" stroke="#ffe7a7" stroke-width="2"/>'],
+ KK:['#ffe2ba','#fa875c','<circle cx="42" cy="27" r="12" fill="#fb9461"/><path fill="#6bbeb5" d="M0 37q9-3 19 0t20 0 25 0v27H0z"/><path stroke="#fff3c7" stroke-width="2" d="M36 41h13m-17 5h12m-4 5h15"/><path fill="#e9b779" d="M0 48q24 1 44 16H0z"/><path fill="#12615d" d="M5 55Q19 35 16 20q6 16-6 35zM17 21Q6 20 0 28q1-12 15-10Q8 12 3 12q8-5 14 4Q16 7 28 6q-7 5-8 11 9-7 17 3-9-3-16 0 9 1 7 12-4-8-11-11z"/>'],
+ MO:['#f1d7cf','#ffac73','<path fill="#dab399" d="M0 43 11 33 18 42 46 39 57 25 64 36v28H0z"/><path fill="#fef1ca" d="M7 53V35h5V24h6v-5l14-10 14 10v5h6v11h5v18z"/><path stroke="#af644b" stroke-width="2" fill="none" d="M32 4v7m-3-4h6M15 21l17-12 17 12M11 25h42M6 35h52M9 51h46"/><path fill="#8a5147" d="M14 51v-9a4 4 0 0 1 8 0v9zm13 0V41a5 5 0 0 1 10 0v10zm15 0v-9a4 4 0 0 1 8 0v9zM18 28h4v5h-4zm12 0h4v5h-4zm12 0h4v5h-4z"/><circle cx="32" cy="19" r="3" fill="#a1614e"/><path fill="#b06f59" d="M0 53h64v11H0z"/><path stroke="#fad7b5" stroke-width="2" d="M8 56h48M4 60h56"/>']
+};
+function picture(k){
+ const [sky,sun,scene]=art[k];
+ return '<svg class="picture" aria-hidden="true" viewBox="0 0 64 64"><path fill="'+sky+'" d="M0 0h64v64H0z"/>'+(k==='KK'?'':'<circle cx="50" cy="14" r="8" fill="'+sun+'"/>')+scene+'</svg>'
 }
-let sh=document.getElementById('share'),urlField=document.getElementById('sharelink'),shTitle='',timer;
-function toast(msg){let t=document.getElementById('toast');t.hidden=false;t.textContent=msg;clearTimeout(timer);timer=setTimeout(()=>t.hidden=true,3000)}
+let individual=false;
+const totalFor=c=>sum(amounts(c,false));
+const dep=c=>c.flights[0][0]+' '+c.flights[0][3];
+const arr=c=>c.flights[1][5].includes(' ')?c.flights[1][5]:c.flights[1][0]+' '+c.flights[1][5];
+const hours=c=>c.play.split(' · ')[0];
+const entry=c=>'<span class="permit">'+tips[c.tag][1]+'</span>';
+const pageTop=c=>'<header class="bar">'+(c?'<a class="back" href="'+location.pathname+location.search+'">'+arrow+'全部城市</a><span id="day-context"></span>':'<div class="logo">'+badge+'上海出发 <span>2026 — 2027</span></div>')+'<button class="share" onclick="shareView()">'+shareIcon+'分享</button></header>';
+function pricesChg(single){
+ individual=single;
+ for(const e of document.querySelectorAll('[data-sum]'))e.textContent=Y(totalFor(C[e.dataset.sum])/(single?2:1));
+ document.querySelectorAll('[data-price]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.price===String(+single)));
+}
+function overview(){
+ const cities=Object.values(C).sort((a,b)=>totalFor(a)-totalFor(b));
+ app.innerHTML=pageTop()+ '<div class="intro"><div><h1>跨年去哪儿？</h1><p>四天三晚，上海直飞往返。选一座城市看行程。</p></div>'+
+ '<div class="choose" role="group" aria-label="预算显示"><button data-price="0" onclick="pricesChg(false)">两人预算</button><button data-price="1" onclick="pricesChg(true)">人均</button></div></div>'+
+ '<nav class="panel cities" aria-label="五城行程，按预算从低到高排列"><div class="columns"><span>目的地</span><span>上海起飞</span><span>抵达上海</span><span>游玩时间</span><span>预算从低到高</span></div>'+
+ cities.map(c=>'<a class="destination" href="#'+c.tag+'"><div class="place">'+picture(c.tag)+'<div><div class="name"><b>'+c.cn+'</b>'+entry(c)+'</div><span class="flavour">'+tips[c.tag][0]+'</span></div></div>'+
+ '<span class="times"><time class="out">'+dep(c)+'<span> 出发</span></time><time class="in">'+arr(c)+'<span> 抵沪</span></time></span><span class="length"><span>可玩</span>'+hours(c)+'</span><strong data-sum="'+c.tag+'"></strong>'+arrow+'</a>').join('')+'</nav>'+
+ '<p class="fine">含机票、托运、住宿、餐饮、交通、活动和签证预算。<br>机票和酒店按 12 月 20 日携程报价估算。'+(Object.keys(edits).length?' 本页已调整部分预算。':'')+'</p>';
+ pricesChg(individual)
+}
+
+
+function city(c){
+ const fare=totalFor(c);
+ const part=(icon,heading,body)=>'<details class="more"><summary>'+icon+heading+arrow+'</summary><div class="inside">'+body+'</div></details>';
+ app.innerHTML=pageTop(c)+
+ '<section class="lead"><div class="place">'+picture(c.tag)+'<div><div class="name"><h1>'+c.cn+'</h1>'+entry(c)+'</div><p>'+c.headline+'</p></div></div>'+
+ '<div class="amt"><div>两人约 <strong id="total">'+Y(fare)+'</strong></div><span id="mean">人均约 '+Y(fare/2)+'</span></div></section>'+
+ '<div class="travel"><span>上海出发 <time>'+dep(c)+'</time></span><span>抵达上海 <time>'+arr(c)+'</time></span><span>游玩'+hours(c)+'</span></div>'+
+ '<section class="plan"><div class="section-label"><h2>四天怎么玩</h2><span>点日期看时间表和地图</span></div><div class="panel calendar">'+
+ c.days.map((d,i)=>'<article class="journey"><button class="day" id="day'+i+'" aria-controls="route'+i+'" aria-expanded="false" onclick="expandDay('+i+')"><time>'+d.date.split(' ')[0]+'</time><span>'+d.title+'</span>'+arrow+'</button><div class="routebody" id="route'+i+'" hidden></div></article>').join('')+
+ '</div></section><section class="prep"><h2>行前准备</h2><div class="panel">'+
+ part(ticket,'航班与住宿','<p class="reason">'+c.what+'</p>'+fbox(c)+'<p class="alternative">'+c.other+'</p>')+
+ part(wallet,'预算明细',calc(c))+
+ part(book,'入境准备与预订链接',ref(c))+
+ '</div></section><footer class="resources"><a download href="'+getPdf(c)+'">'+saveIcon+'下载'+c.cn+'行程 PDF</a><a download href="five-city-new-year.kml">五城地图 KML</a><button onclick="window.print()">打印行程</button></footer>';
+}
+function route(c,d){
+ return '<div class="routebar"><details class="map-toggle"><summary>'+pinIcon+'当天地图'+arrow+'</summary>'+map(c,d)+'</details>'+
+ '<div class="routetext">'+(c.unit==='千盾'?'越南当地时间，比上海慢 1 小时':'与上海无时差')+' · 点地名查看导航</div></div>'+
+ '<div class="timeline">'+d.items.map(([t,p,n,v,desc])=>{
+
+ const number=d.pins.indexOf(p)+1;
+ const point=number?'<span class="dot">'+number+'</span>':'';
+ return '<div class="stop"><time>'+t+'</time><div>'+point+ext(go(c,p),n+' <span class="jump" aria-hidden="true">↗</span>')+'<p>'+desc+'</p></div></div>'
+ }).join('')+'</div><div class="overnight">'+d.bed+'</div><p class="hint">'+d.hint+'</p>'+
+ '<details class="breakdown"><summary>当天两人花费约 '+dayTotal(c,d)+arrow+'</summary><div class="soft">不含机酒和签证 · '+c.rate+(c.unit==='千盾'?' · 100 千盾为 10 万盾':'')+'</div>'+costs(c,d)+d.items.map(([t,p,n,v])=>'<div class="bill"><span>'+n+'</span><span>'+local(c,v)+'</span></div>').join('')+'</details>'
+}
+function expandDay(i,link=false){
+ const next=ix===i?-1:i;
+ const buttons=app.querySelectorAll('.day');
+ if(ix>=0){
+  buttons[ix].setAttribute('aria-expanded','false');
+  document.getElementById('route'+ix).hidden=true;
+ }
+ ix=next;
+ document.getElementById('day-context').textContent=ix>=0?C[selected].cn+' · '+C[selected].days[ix].date.slice(0,5):'';
+ if(ix>=0){
+  const body=document.getElementById('route'+ix);
+  if(!body.childElementCount)body.innerHTML=route(C[selected],C[selected].days[ix]);
+  body.hidden=false;buttons[ix].setAttribute('aria-expanded','true');
+ }
+ if(!link)history.replaceState(history.state,'','#'+selected+(ix>=0?'-'+(ix+1):''));
+ if(ix>=0 || buttons[i].getBoundingClientRect().top<0)buttons[i].scrollIntoView({block:'start'});
+}
+function revise(i,val){
+ const c=C[selected],q=amounts(c,false).slice();
+ q[i]=val===''?base(c)[i]:Math.max(0,Number(val)||0);
+ if(q.every((v,j)=>v===base(c)[j]))delete edits[selected];else edits[selected]=q;
+ app.querySelector('#val'+i).textContent=Y(q[i]);
+ app.querySelector('#total').textContent=Y(sum(q));
+ app.querySelector('#mean').textContent='人均约 '+Y(sum(q)/2);
+ app.querySelector('#estimate').textContent='两人合计 '+Y(sum(q))+'　人均约 '+Y(sum(q)/2)
+}
+function resetEdits(){
+ const original=base(C[selected]);
+ app.querySelectorAll('.edit input').forEach((field,i)=>{field.value=original[i];revise(i,field.value)})
+}
+const sh=document.getElementById('share'),urlField=document.getElementById('sharelink');
+let shTitle='';
 function changeShare(mode){
- const c=C[selected], d=c.days[ix], code=mode===0?'all':selected+(mode===2?'-'+(ix+1):'');
+ const c=C[selected],code=mode===0?'all':selected+(mode===2?'-'+(ix+1):'');
  const url=new URL('./',location.href);url.hash=mode===0?'':code;urlField.value=url.href;
- shTitle=mode===0?'上海出发 · 五城跨年旅行手册':(mode===1?c.cn+' · 四天三晚跨年旅行':c.cn+' · '+d.date+' · '+d.title);
+ shTitle=mode===0?title:mode===1?c.cn+' · 四天三晚跨年旅行':c.cn+' · '+c.days[ix].date+' · '+c.days[ix].title;
  document.getElementById('qcap').textContent=shTitle;document.getElementById('qr').src='assets/qr-'+code+'.svg';
- for(let e of sh.querySelectorAll('[data-mode]')){let m=+e.dataset.mode;e.classList.toggle('active',m===mode);e.setAttribute('aria-pressed',m===mode)}
- document.getElementById('copy').textContent='复制链接';document.getElementById('msg').textContent='扫码即可查看。修改过的预算只保留在当前页面。'
+ for(const e of sh.querySelectorAll('[data-mode]')){e.setAttribute('aria-pressed',Number(e.dataset.mode)===mode)}
+ document.getElementById('copy').textContent='复制链接';document.getElementById('msg').textContent=Object.keys(edits).length?'分享链接保留原预算。':'对方也可以扫码查看。'
 }
-function shareView(day,city=false){
- const c=C[selected];sh.querySelector('[data-mode="1"]').textContent=c.cn;sh.querySelector('[data-mode="2"]').textContent=c.days[ix].date.split(' ')[0];
+function shareView(){
+ const c=C[selected];
+ sh.querySelector('.opts').hidden=!c;
+ if(c){
+  sh.querySelector('[data-mode="1"]').textContent=c.cn;
+  const day=sh.querySelector('[data-mode="2"]');
+  day.hidden=ix<0;
+  if(ix>=0)day.textContent=c.days[ix].date.split(' ')[0];
+ }
  document.getElementById('native').hidden=!navigator.share;
- document.getElementById('native').style.display=navigator.share?'inline-flex':'none';
- changeShare(day?2:city?1:0);sh.showModal()
+ changeShare(ix>=0?2:c?1:0);sh.showModal()
 }
 async function copyShare(){
  let ok=false;
  try{await navigator.clipboard.writeText(urlField.value);ok=true}catch(e){urlField.focus();urlField.select();try{ok=!!document.execCommand('copy')}catch(e){}}
  document.getElementById('copy').textContent=ok?'链接已复制':'手动复制';
- document.getElementById('msg').textContent=ok?'可以把链接直接发给同行的人。':'请选中上方的链接，长按复制。'
+ document.getElementById('msg').textContent=ok?'可以把链接发给同行的人了。':'请选中上方的链接，长按复制。'
 }
 async function mobileShare(){try{await navigator.share({title:shTitle,text:shTitle,url:urlField.value})}catch(e){if(e.name!=='AbortError')await copyShare()}}
-sh.addEventListener('click',e=>{if(e.target===sh){let z=sh.getBoundingClientRect();if(e.clientX<z.left||e.clientX>z.right||e.clientY<z.top||e.clientY>z.bottom)sh.close()}})
-function init(){const m=location.hash.match(/^#(PG|HN|SG|KK|MO)(?:-([1-4]))?$/);selected=m?m[1]:'PG';ix=m&&m[2]?Number(m[2])-1:0;show();if(m&&m[2])requestAnimationFrame(()=>flyTo('daily'));else if(m)window.scrollTo(0,0)}
-addEventListener('hashchange',init)
-addEventListener('beforeprint',()=>{if(!window.autoPDF){printCity(selected);tighten()}})
+sh.addEventListener('click',e=>{if(e.target===sh){const z=sh.getBoundingClientRect();if(e.clientX<z.left||e.clientX>z.right||e.clientY<z.top||e.clientY>z.bottom)sh.close()}})
+function init(){
+ if(sh.open)sh.close();
+ const m=location.hash.match(/^#(PG|HN|SG|KK|MO)(?:-([1-4]))?$/);
+ selected=m?m[1]:null;ix=-1;
+ document.title=selected?C[selected].cn+' · 上海出发跨年旅行':title;
+ if(!m)overview();else city(C[selected]);
+ if(m&&m[2])expandDay(Number(m[2])-1,true);
+ else window.scrollTo(0,0)
+}
+app.addEventListener('click',e=>{
+ const link=e.target.closest('a.back,a.destination');
+ if(!link||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+ e.preventDefault();
+ if(link.classList.contains('back')&&history.state?.fromChooser){history.back();return}
+ history.pushState({fromChooser:!!link.hash},'',link.href);
+ init();
+ app.querySelector('h1').setAttribute('tabindex','-1');app.querySelector('h1').focus({preventScroll:true});
+});
+addEventListener('popstate',init);
+addEventListener('beforeprint',()=>{
+ if(window.autoPDF)return;
+ if(selected){printCity(selected);tighten()}
+ else paper.innerHTML='<section class="sheet summaryprint"><h1>上海出发 · 四天三晚跨年旅行 · '+(individual?'人均预算':'两人预算')+'</h1>'+app.querySelector('nav').outerHTML+app.querySelector('.fine').outerHTML+'</section>';
+});
+addEventListener('afterprint',()=>{if(!window.autoPDF)paper.replaceChildren()});
 init()
+
 
 </script></body></html>
